@@ -1,0 +1,58 @@
+# H3 side by side chain
+
+Character swaps with MiniMax H3: no character LoRAs, no Viggle, no masking the character. Just prompting and latent pinning, chained so it can run as long as you want.
+
+## How it works
+
+- The original video goes in the **top strip** of a 1472x1280 canvas. A noise mask **pins** it, so it's never redrawn.
+- H3 draws the swapped character in the **bottom 1472x832**, copying the motion, timing and camera from the top. The bottom is cropped out at the end.
+- The original side doesn't need to be the same size as the rendered side. Here it's a 788x444 box, so most of the resolution goes to the new video.
+- The prompt describes the **whole frame**: the top strip (the original) and the bottom (the swapped character doing the same thing), with timestamps. Getting the prompt right is most of the work.
+- **Chaining:** each piece starts with the **last 22 frames of the piece before**, held from its real **latent** (Geiru Context), not from decoded video, so there are no colour seams at the joins. Geiru Keystone + Keystone Attention keep the first piece's look, so a long chain doesn't get darker.
+
+## The two workflows
+
+| file | what it is |
+|---|---|
+| `workflows/H3_side_by_side_ENDLESS.json` | **One piece per run.** Change the prompt (and optional stills) for the next part of the video and run again. The piece number goes up by itself, and each run continues from the saved latent of the one before. As long as you like. |
+| `workflows/H3_side_by_side_DEMO_3pieces.json` | The same row **three times**, chained in one graph. One click renders a 22.9 s GTA example and joins it. |
+
+Both are folded into labelled subgraphs, with notes on every section. The settings you change sit on the main canvas.
+
+`example_outputs/demo_3pieces_joined.mp4` is the demo's output, with the workflow embedded (drag it into ComfyUI).
+
+## Install
+
+**Node packs** (ComfyUI core does the rest):
+- [Video Helper Suite](https://github.com/Kosinkadink/ComfyUI-VideoHelperSuite)
+- [KJNodes](https://github.com/kijai/ComfyUI-KJNodes) (low VRAM + Sage attention patches)
+- [Geiru Context Suite](https://github.com/roycho87/geiru_context_suite) by roycho. **Until [PR #10](https://github.com/roycho87/geiru_context_suite/pull/10) is merged, use the branch with the fix:** `git clone -b keep-pixel-noise-mask https://github.com/LucianoCirino/geiru_context_suite`. Without it, the original side is redrawn from piece 2 on.
+
+**Models** (names as in my setup; pick your own copies in the loaders):
+- `minimax_h3_fl2va_pruned_int8_convrot` (diffusion model; Ref2VA works for this too)
+- `pika_h3_flex_fl2va_comfy_bf16` (Pika flex FL2VA turbo LoRA, strength 1.0; other turbos should work)
+- `qwen3vl_32b_minimax_h3_int8_convrot` (text encoder)
+- `minimax_h3_video_vae_int8_convrot` and `minimax_h3_audio_vae_fp32`
+
+**Example inputs:** copy `example_inputs/gta_example/` into `ComfyUI/input/`, so you have `ComfyUI/input/gta_example/...`.
+
+## Using the ENDLESS workflow
+
+1. **PIECE NUMBER** = 1, then run. Piece 1 is rendered, and its latent is saved to `output/<CHAIN FOLDER>/clip_00001.safetensors`.
+2. Change the **PROMPT** (and **PICTURE 2** if you use it) for the next part of the source, then run again. The piece number goes up by itself.
+3. Repeat. Each piece video is saved to `output/video/h3_side_by_side/`, already trimmed (the 22 shared frames are cut) and with the source's sound. Join them in order.
+
+- **FRAMES PER PIECE** must be 17n + 5 (192 = 8 s), and the same for every piece of a chain. Where each piece starts in the source is worked out from it.
+- **Re-roll a piece:** set the piece number back to it (counter on *fixed*) and change the seed or prompt. Its latent is overwritten, so later pieces continue from the new one.
+- **PICTURE 2 is optional:** high-quality stills of the background from that part of the source. I mostly use them when the original side is much smaller than the rendered side, so H3 still sees the background in full detail. Otherwise leave it out (delete the node and its link).
+
+## Settings that matter
+
+- **lcm, 6 steps**, manual sigmas `1.0, 0.973, 0.923, 0.8, 0.571, 0.333, 0`, no CFG.
+- **16 GB:** KJ Chunk FeedForward + Low VRAM Attention with **head_chunks 14**. Geiru Keystone Attention follows that number; at the default 4, its blend ran out of memory on a 209-frame piece.
+- **Speed:** KJ Mem Eff Sage on the dense steps + ComfyUI's Block Sparse Attention on the middle steps. About **3x** plain attention on a 5070 Ti (needs a recent sageattention, RTX 40/50).
+
+## Measured on one RTX 5070 Ti (16 GB)
+
+- Demo, 3 pieces (192 + 209 + 192 frames at 1472x1280): **44 min** for all of it, model loading included.
+- Endless: **10–16 min per piece** (each run loads the models and encodes its prompt again).
