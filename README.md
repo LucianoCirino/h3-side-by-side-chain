@@ -26,7 +26,7 @@ Both are folded into labelled subgraphs, with notes on every section. The settin
 **Node packs** (ComfyUI core does the rest):
 - [Video Helper Suite](https://github.com/Kosinkadink/ComfyUI-VideoHelperSuite)
 - [KJNodes](https://github.com/kijai/ComfyUI-KJNodes) (low VRAM + Sage attention patches)
-- [Geiru Context Suite](https://github.com/roycho87/geiru_context_suite) by roycho. **Until [PR #10](https://github.com/roycho87/geiru_context_suite/pull/10) is merged, use the branch with the fix:** `git clone -b keep-pixel-noise-mask https://github.com/LucianoCirino/geiru_context_suite`. Without it, the original side is redrawn from piece 2 on.
+- [Geiru Context Suite](https://github.com/roycho87/geiru_context_suite) by roycho, **up to date** (needs [PR #10](https://github.com/roycho87/geiru_context_suite/pull/10), merged 2026-12-01: without it, the original side is redrawn from piece 2 on).
 
 **Models** (names as in my setup; pick your own copies in the loaders):
 - `minimax_h3_fl2va_pruned_int8_convrot` (diffusion model; Ref2VA works for this too)
