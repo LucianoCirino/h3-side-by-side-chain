@@ -2,9 +2,13 @@
 
 Character swaps with MiniMax H3: no character LoRAs, no Viggle, no masking the character. Just prompting and latent pinning, chained so it can run as long as you want.
 
+![original vs swap](docs/compare.gif)
+
+*Left: the original game footage. Right: the swap, rendered on one RTX 5070 Ti.*
+
 ![what is kept and what is rendered](docs/how_it_works.gif)
 
-*Top: the original video, pinned. Bottom: what H3 renders while copying it. Only the bottom is kept.*
+*What H3 actually renders: the original video pinned on top, the swap drawn below it while copying it. Only the bottom is kept.*
 
 ## How it works
 
@@ -31,12 +35,12 @@ The example is the first 22 s of my **Geiru Theft Auto** video, made with the EN
 
 ![source](docs/step1_source.jpg)
 
-**2. Each render, before the cut**: the full 1472x1280 canvas H3 renders. The **top strip is the original**, pinned and untouched. The **bottom is H3's**, copying the motion and timing from the top. One run per piece.
-[`piece 1`](docs/2_piece1_full_canvas.mp4) · [`piece 2`](docs/2_piece2_full_canvas.mp4) · [`piece 3`](docs/2_piece3_full_canvas.mp4)
+**2. Three separate renders, before the cut**: one run each. Every render is the full 1472x1280 canvas: the **original on top**, pinned and untouched, and **H3's render below**, copying the motion and timing from the top. They overlap a little in source time, because each one starts with the last 22 frames of the one before.
+[`render 1`](docs/2_piece1_full_canvas.mp4) · [`render 2`](docs/2_piece2_full_canvas.mp4) · [`render 3`](docs/2_piece3_full_canvas.mp4)
 
-![pieces, full canvas](docs/step2_pieces_full_canvas.jpg)
+![three separate renders](docs/step2_three_renders.gif)
 
-**3. The pieces chained, before the cut**: each piece starts with the last 22 frames of the one before (held from its latent), so those 22 frames are cut once and the pieces butt together. The frames below are just before and after each join.
+**3. Chained, before the cut**: renders 2 and 3 drop their first 22 frames (copies of the end of the render before), and the three play back to back. Here are both joins, the last frame of one render next to the first kept frame of the next:
 [`docs/3_chained_full_canvas.mp4`](docs/3_chained_full_canvas.mp4)
 
 ![chained, around the joins](docs/step3_chained_joins.jpg)
@@ -56,6 +60,14 @@ The example is the first 22 s of my **Geiru Theft Auto** video, made with the EN
 Both are folded into labelled subgraphs, with notes on every section. The settings you change sit on the main canvas.
 
 `example_outputs/demo_3pieces_joined.mp4` is the demo's output, with the workflow embedded (drag it into ComfyUI).
+
+**ENDLESS:** settings on the left, then one row of labelled subgraphs: MODELS → CANVAS → PROMPT → GEIRU CHAIN → SAMPLE → SAVE.
+
+![endless workflow](docs/workflow_endless.png)
+
+**3-PIECE DEMO:** the same row three times, each one continuing from the row above, then JOIN.
+
+![demo workflow](docs/workflow_demo.png)
 
 ## Install
 

@@ -1,5 +1,5 @@
 {
- "id": "48956cae-8c75-44d2-8b2c-d0ff1e065d13",
+ "id": "91e63586-5c22-4674-9d9c-aa9ba7cf2280",
  "revision": 0,
  "last_node_id": 61,
  "last_link_id": 98,
@@ -393,8 +393,8 @@
    "id": 5,
    "type": "ComfyMathExpression",
    "pos": [
-    0,
-    870
+    740,
+    700
    ],
    "size": [
     400,
@@ -852,7 +852,7 @@
    "type": "LTXVSeparateAVLatent",
    "pos": [
     2120,
-    330
+    470
    ],
    "size": [
     166.8228515625,
@@ -894,7 +894,7 @@
    "type": "LTXVConcatAVLatent",
    "pos": [
     2120,
-    430
+    590
    ],
    "size": [
     154.839453125,
@@ -937,11 +937,11 @@
    "type": "MarkdownNote",
    "pos": [
     -780,
-    -580
+    -410
    ],
    "size": [
     740,
-    470
+    300
    ],
    "flags": {},
    "order": 7,
@@ -964,11 +964,11 @@
    "type": "MarkdownNote",
    "pos": [
     0,
-    -400
+    -300
    ],
    "size": [
     1100,
-    290
+    190
    ],
    "flags": {},
    "order": 8,
@@ -991,11 +991,11 @@
    "type": "MarkdownNote",
    "pos": [
     1200,
-    -410
+    -300
    ],
    "size": [
     420,
-    300
+    190
    ],
    "flags": {},
    "order": 9,
@@ -1018,11 +1018,11 @@
    "type": "MarkdownNote",
    "pos": [
     1660,
-    -410
+    -260
    ],
    "size": [
     420,
-    300
+    150
    ],
    "flags": {},
    "order": 10,
@@ -1045,11 +1045,11 @@
    "type": "MarkdownNote",
    "pos": [
     2120,
-    -410
+    -240
    ],
    "size": [
     420,
-    300
+    130
    ],
    "flags": {},
    "order": 11,
@@ -1072,11 +1072,11 @@
    "type": "MarkdownNote",
    "pos": [
     2580,
-    -410
+    -270
    ],
    "size": [
     420,
-    300
+    160
    ],
    "flags": {},
    "order": 12,
@@ -1099,11 +1099,11 @@
    "type": "MarkdownNote",
    "pos": [
     3040,
-    -410
+    -210
    ],
    "size": [
     420,
-    300
+    100
    ],
    "flags": {},
    "order": 13,
@@ -1126,11 +1126,11 @@
    "type": "MarkdownNote",
    "pos": [
     3500,
-    -410
+    -270
    ],
    "size": [
     420,
-    300
+    160
    ],
    "flags": {},
    "order": 14,
@@ -1150,7 +1150,7 @@
   },
   {
    "id": 57,
-   "type": "b6594c40-6713-455f-be07-73a97a60c308",
+   "type": "0dbab039-8f4f-4119-b936-12496d9fad3c",
    "pos": [
     1200,
     0
@@ -1222,7 +1222,7 @@
   },
   {
    "id": 58,
-   "type": "183aa884-cad3-4ea8-9da0-6e26de10f095",
+   "type": "3ad099ea-e1b0-47e9-95d4-3468779be571",
    "pos": [
     1660,
     0
@@ -1280,7 +1280,7 @@
   },
   {
    "id": 59,
-   "type": "abf5949a-a317-4e49-b121-1cd36403b2f1",
+   "type": "90f3db5d-2ca8-46b9-a3d0-f2af3344a1ff",
    "pos": [
     2580,
     0
@@ -1365,7 +1365,7 @@
   },
   {
    "id": 60,
-   "type": "3400df8d-5244-4975-82e4-6a604ce0c643",
+   "type": "827e42df-159f-445c-8940-68f8fb284dfa",
    "pos": [
     3040,
     0
@@ -1432,7 +1432,7 @@
   },
   {
    "id": 61,
-   "type": "d022a5b4-e4a3-491e-9f6d-ad76699f8d88",
+   "type": "f51b3ea3-74e0-4699-b8e7-e07b50a7b4aa",
    "pos": [
     3500,
     0
@@ -1772,7 +1772,7 @@
     -20,
     -70,
     1180,
-    1170
+    1009.224545982536
    ],
    "color": "#3f789e",
    "flags": {}
@@ -1784,7 +1784,7 @@
     2100,
     -70,
     440,
-    576
+    736
    ],
    "color": "#b58b2a",
    "flags": {}
@@ -1853,7 +1853,7 @@
  "definitions": {
   "subgraphs": [
    {
-    "id": "b6594c40-6713-455f-be07-73a97a60c308",
+    "id": "0dbab039-8f4f-4119-b936-12496d9fad3c",
     "version": 1,
     "state": {
      "lastGroupId": 7,
@@ -1885,7 +1885,7 @@
     "inputs": [],
     "outputs": [
      {
-      "id": "bc3357db-8e4f-4664-9a2f-394ce2a038b3",
+      "id": "c8ab4905-1381-4d83-9165-181f7d2b6144",
       "name": "model",
       "type": "MODEL",
       "linkIds": [
@@ -1898,7 +1898,7 @@
       ]
      },
      {
-      "id": "5271e12d-6449-44f5-9721-85070ff41d21",
+      "id": "cd6ee278-ab60-473a-9bb2-9640ce0cd84d",
       "name": "CLIP",
       "type": "CLIP",
       "linkIds": [
@@ -1911,7 +1911,7 @@
       ]
      },
      {
-      "id": "a4920a54-58b2-4a86-9392-0e627f9a3ecd",
+      "id": "335a4287-2692-4396-bb69-f0546af73f58",
       "name": "VAE",
       "type": "VAE",
       "linkIds": [
@@ -1924,7 +1924,7 @@
       ]
      },
      {
-      "id": "de20fb62-5867-4da1-b73a-06e47c62d7a3",
+      "id": "0851a76c-961d-4842-bf32-63ed4655dae4",
       "name": "VAE_1",
       "type": "VAE",
       "linkIds": [
@@ -1937,7 +1937,7 @@
       ]
      },
      {
-      "id": "e289e469-9aa5-46de-838d-1a7896289e6a",
+      "id": "1fe6d108-96bd-48f2-a786-aa2b30541f45",
       "name": "SAMPLER",
       "type": "SAMPLER",
       "linkIds": [
@@ -1950,7 +1950,7 @@
       ]
      },
      {
-      "id": "12bbaa23-632b-41e9-b98e-47cb18651c03",
+      "id": "7a78216a-00ad-46ed-a396-3bec29f274e9",
       "name": "SIGMAS",
       "type": "SIGMAS",
       "linkIds": [
@@ -2719,7 +2719,7 @@
     "extra": {}
    },
    {
-    "id": "183aa884-cad3-4ea8-9da0-6e26de10f095",
+    "id": "3ad099ea-e1b0-47e9-95d4-3468779be571",
     "version": 1,
     "state": {
      "lastGroupId": 7,
@@ -2750,7 +2750,7 @@
     },
     "inputs": [
      {
-      "id": "5ac40a27-1d30-439a-91c6-97f52968d708",
+      "id": "62ce49db-1ec6-47cd-b57c-4130f26970f7",
       "name": "image",
       "type": "IMAGE",
       "linkIds": [
@@ -2763,7 +2763,7 @@
       ]
      },
      {
-      "id": "63ad252e-2180-4d0a-9555-d33f2334502c",
+      "id": "bb91924f-f625-4ee8-9fc6-79f6c58030c5",
       "name": "batch_size",
       "type": "INT",
       "linkIds": [
@@ -2777,7 +2777,7 @@
       ]
      },
      {
-      "id": "75ec1766-619b-4564-a29e-e2eaa3a77f61",
+      "id": "5f9f27e5-b016-4a24-966d-ad2cc6d8e647",
       "name": "vae",
       "type": "VAE",
       "linkIds": [
@@ -2792,7 +2792,7 @@
     ],
     "outputs": [
      {
-      "id": "3a304110-5f3e-4266-856f-355daf046dfe",
+      "id": "0a595d6a-0b40-46b9-86d7-75f6b8e41c4a",
       "name": "LATENT",
       "type": "LATENT",
       "linkIds": [
@@ -3644,7 +3644,7 @@
     "extra": {}
    },
    {
-    "id": "abf5949a-a317-4e49-b121-1cd36403b2f1",
+    "id": "90f3db5d-2ca8-46b9-a3d0-f2af3344a1ff",
     "version": 1,
     "state": {
      "lastGroupId": 7,
@@ -3675,7 +3675,7 @@
     },
     "inputs": [
      {
-      "id": "47082c0e-2be1-4fbb-94ce-b72c83b41614",
+      "id": "7670c1f3-e61e-49d1-97c1-afe569b8ba2c",
       "name": "latent_path",
       "type": "STRING",
       "linkIds": [
@@ -3689,7 +3689,7 @@
       ]
      },
      {
-      "id": "508ea964-fdcb-4ed0-9ff9-9ec2f309b392",
+      "id": "40b5f9f2-ae87-4ab1-98c5-d9726b0271cc",
       "name": "clip_index",
       "type": "INT",
       "linkIds": [
@@ -3702,7 +3702,7 @@
       ]
      },
      {
-      "id": "bc0cfb0e-9362-4c46-937d-24abecaabef3",
+      "id": "a80a1b90-1d73-44d1-a8ee-402f640b0d4a",
       "name": "latent",
       "type": "LATENT",
       "linkIds": [
@@ -3715,7 +3715,7 @@
       ]
      },
      {
-      "id": "7db95d92-1385-4920-a361-73dc8ca46ca9",
+      "id": "68087dff-7e7e-48d2-96fa-986d49d4e06d",
       "name": "shot_number",
       "type": "INT",
       "linkIds": [
@@ -3730,7 +3730,7 @@
       ]
      },
      {
-      "id": "510c94e3-ac9d-47c0-9bef-acd06c1c6197",
+      "id": "d8be10b3-7485-4ec4-b0f8-ef5e4bf2186b",
       "name": "model",
       "type": "MODEL",
       "linkIds": [
@@ -3746,7 +3746,7 @@
     ],
     "outputs": [
      {
-      "id": "4c884fe1-44eb-4e4f-bf0f-dcacc6bd3888",
+      "id": "f453c803-a49b-44b1-894d-57d888b18d31",
       "name": "av_latent",
       "type": "LATENT",
       "linkIds": [
@@ -3759,7 +3759,7 @@
       ]
      },
      {
-      "id": "69f4e233-01d1-4f14-887d-63398fee8a40",
+      "id": "bd7f8dac-13c4-485b-b32d-02d69ec179df",
       "name": "MODEL",
       "type": "MODEL",
       "linkIds": [
@@ -4464,7 +4464,7 @@
     "extra": {}
    },
    {
-    "id": "3400df8d-5244-4975-82e4-6a604ce0c643",
+    "id": "827e42df-159f-445c-8940-68f8fb284dfa",
     "version": 1,
     "state": {
      "lastGroupId": 7,
@@ -4495,7 +4495,7 @@
     },
     "inputs": [
      {
-      "id": "20bdd419-2978-4f24-a683-6e2322e6d475",
+      "id": "91b3e74a-8904-4d8a-aff8-d1595457e31d",
       "name": "model",
       "type": "MODEL",
       "linkIds": [
@@ -4508,7 +4508,7 @@
       ]
      },
      {
-      "id": "075aa179-64c0-46e7-a9eb-b5b22eee7d6d",
+      "id": "79e02fd0-e82e-484a-a558-567cb8f7be07",
       "name": "conditioning",
       "type": "CONDITIONING",
       "linkIds": [
@@ -4521,7 +4521,7 @@
       ]
      },
      {
-      "id": "cc912ce1-d67d-415d-a36d-b927c865eb17",
+      "id": "0a8fa10e-4093-4e28-b911-eb0ab1101e69",
       "name": "noise",
       "type": "NOISE",
       "linkIds": [
@@ -4534,7 +4534,7 @@
       ]
      },
      {
-      "id": "e1eb57fb-4373-4b8d-a33f-43abf9c67a6f",
+      "id": "a84f6e88-2548-47ca-9b34-8dfc59c39d61",
       "name": "sampler",
       "type": "SAMPLER",
       "linkIds": [
@@ -4547,7 +4547,7 @@
       ]
      },
      {
-      "id": "b58320e2-2499-4380-b8ef-3ab9084cd0d6",
+      "id": "586ca725-ed2c-4291-87be-40c0411dbd41",
       "name": "sigmas",
       "type": "SIGMAS",
       "linkIds": [
@@ -4560,7 +4560,7 @@
       ]
      },
      {
-      "id": "62b071e3-2c4a-4681-98b2-e16c9295023f",
+      "id": "6bede32e-35cf-4f11-aa77-08e2e9735e64",
       "name": "latent_image",
       "type": "LATENT",
       "linkIds": [
@@ -4575,7 +4575,7 @@
     ],
     "outputs": [
      {
-      "id": "1e6d35c2-edc5-4cd0-8cd6-d6b7711e095a",
+      "id": "ccff8efe-0d75-4d62-958f-6a78342cdb2b",
       "name": "output",
       "type": "LATENT",
       "linkIds": [
@@ -4769,7 +4769,7 @@
     "extra": {}
    },
    {
-    "id": "d022a5b4-e4a3-491e-9f6d-ad76699f8d88",
+    "id": "f51b3ea3-74e0-4699-b8e7-e07b50a7b4aa",
     "version": 1,
     "state": {
      "lastGroupId": 7,
@@ -4800,7 +4800,7 @@
     },
     "inputs": [
      {
-      "id": "2e7bc4de-e01b-46b8-a4b4-53c412272af0",
+      "id": "cd76f2f9-df46-4710-9df5-c11d047ae682",
       "name": "string_a",
       "type": "STRING",
       "linkIds": [
@@ -4813,7 +4813,7 @@
       ]
      },
      {
-      "id": "2fdd0086-e333-4004-ace5-7205b7962daa",
+      "id": "2476d311-1c99-45d1-81d3-af51bc8ced3b",
       "name": "latent",
       "type": "LATENT",
       "linkIds": [
@@ -4827,7 +4827,7 @@
       ]
      },
      {
-      "id": "0be0e52a-ac02-4607-b25f-1923ad35f203",
+      "id": "f4ca32bd-24c2-499e-ae42-122dc9f74951",
       "name": "clip_index",
       "type": "INT",
       "linkIds": [
@@ -4841,7 +4841,7 @@
       ]
      },
      {
-      "id": "064ee92b-f39f-4f7f-8b14-74d12a63cee7",
+      "id": "67627e1e-3523-4f7f-a6d2-6263a93ea1fe",
       "name": "vae",
       "type": "VAE",
       "linkIds": [
@@ -4854,7 +4854,7 @@
       ]
      },
      {
-      "id": "51cae7ba-330c-4649-bb9a-ed10d932fb38",
+      "id": "bffcaf18-b2d3-4e15-93d2-0a25d7be1823",
       "name": "audio",
       "type": "AUDIO",
       "linkIds": [
