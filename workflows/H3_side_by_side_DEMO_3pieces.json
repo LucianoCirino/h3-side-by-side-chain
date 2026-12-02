@@ -1,5 +1,5 @@
 {
- "id": "103c8da2-6945-4ec3-bff8-b2739f9d8933",
+ "id": "04a2ed1d-fa89-40e1-a187-798e58612e81",
  "revision": 0,
  "last_node_id": 141,
  "last_link_id": 276,
@@ -42,12 +42,6 @@
    ],
    "title": "PIECE NUMBER",
    "properties": {
-    "cnr_id": "comfy-core",
-    "ver": "0.45.0",
-    "ue_properties": {
-     "widget_ue_connectable": {},
-     "input_ue_unconnectable": {}
-    },
     "Node name for S&R": "PrimitiveInt"
    },
    "widgets_values": [
@@ -98,12 +92,6 @@
    ],
    "title": "FRAMES (17n + 5)",
    "properties": {
-    "cnr_id": "comfy-core",
-    "ver": "0.45.0",
-    "ue_properties": {
-     "widget_ue_connectable": {},
-     "input_ue_unconnectable": {}
-    },
     "Node name for S&R": "PrimitiveInt"
    },
    "widgets_values": [
@@ -152,12 +140,6 @@
    ],
    "title": "START FRAME in the source",
    "properties": {
-    "cnr_id": "comfy-core",
-    "ver": "0.45.0",
-    "ue_properties": {
-     "widget_ue_connectable": {},
-     "input_ue_unconnectable": {}
-    },
     "Node name for S&R": "PrimitiveInt"
    },
    "widgets_values": [
@@ -304,16 +286,10 @@
    ],
    "title": "SOURCE VIDEO (24 fps)",
    "properties": {
-    "cnr_id": "comfyui-videohelpersuite",
-    "ver": "3234937ff5f3ca19068aaba5042771514de2429d",
-    "ue_properties": {
-     "widget_ue_connectable": {},
-     "input_ue_unconnectable": {}
-    },
     "Node name for S&R": "VHS_LoadVideo"
    },
    "widgets_values": {
-    "video": "gta_example/gta_source_788x444.mp4",
+    "video": "h3sbs_gta_source.mp4",
     "force_rate": 24,
     "custom_width": 0,
     "custom_height": 0,
@@ -326,7 +302,7 @@
      "hidden": false,
      "paused": false,
      "params": {
-      "filename": "gta_example/gta_source_788x444.mp4",
+      "filename": "h3sbs_gta_source.mp4",
       "type": "input",
       "format": "video/mp4",
       "force_rate": 24,
@@ -339,7 +315,7 @@
     }
    },
    "widgets_values_named": {
-    "video": "gta_example/gta_source_788x444.mp4",
+    "video": "h3sbs_gta_source.mp4",
     "force_rate": 24,
     "custom_width": 0,
     "custom_height": 0,
@@ -352,7 +328,7 @@
      "hidden": false,
      "paused": false,
      "params": {
-      "filename": "gta_example/gta_source_788x444.mp4",
+      "filename": "h3sbs_gta_source.mp4",
       "type": "input",
       "format": "video/mp4",
       "force_rate": 24,
@@ -417,20 +393,14 @@
    ],
    "title": "PICTURE 1: character sheet",
    "properties": {
-    "cnr_id": "comfy-core",
-    "ver": "0.45.0",
-    "ue_properties": {
-     "widget_ue_connectable": {},
-     "input_ue_unconnectable": {}
-    },
     "Node name for S&R": "LoadImage"
    },
    "widgets_values": [
-    "gta_example/geiru_sheet.png",
+    "h3sbs_geiru_sheet.png",
     "image"
    ],
    "widgets_values_named": {
-    "image": "gta_example/geiru_sheet.png",
+    "image": "h3sbs_geiru_sheet.png",
     "upload": "image"
    }
   },
@@ -486,20 +456,14 @@
    ],
    "title": "PICTURE 2: piece 1 background stills",
    "properties": {
-    "cnr_id": "comfy-core",
-    "ver": "0.45.0",
-    "ue_properties": {
-     "widget_ue_connectable": {},
-     "input_ue_unconnectable": {}
-    },
     "Node name for S&R": "LoadImage"
    },
    "widgets_values": [
-    "gta_example/stills_piece1.png",
+    "h3sbs_stills_piece1.png",
     "image"
    ],
    "widgets_values_named": {
-    "image": "gta_example/stills_piece1.png",
+    "image": "h3sbs_stills_piece1.png",
     "upload": "image"
    }
   },
@@ -540,12 +504,6 @@
    ],
    "title": "PROMPT piece 1 (whole frame, top + bottom)",
    "properties": {
-    "cnr_id": "comfy-core",
-    "ver": "0.45.0",
-    "ue_properties": {
-     "widget_ue_connectable": {},
-     "input_ue_unconnectable": {}
-    },
     "Node name for S&R": "PrimitiveStringMultiline"
    },
    "widgets_values": [
@@ -592,12 +550,6 @@
    ],
    "title": "SEED piece 1",
    "properties": {
-    "cnr_id": "comfy-core",
-    "ver": "0.45.0",
-    "ue_properties": {
-     "widget_ue_connectable": {},
-     "input_ue_unconnectable": {}
-    },
     "Node name for S&R": "RandomNoise"
    },
    "widgets_values": [
@@ -752,12 +704,6 @@
    ],
    "title": "H3 Reference to Video",
    "properties": {
-    "cnr_id": "comfy-core",
-    "ver": "0.45.0",
-    "ue_properties": {
-     "widget_ue_connectable": {},
-     "input_ue_unconnectable": {}
-    },
     "Node name for S&R": "MiniMaxH3ReferenceToVideo"
    },
    "widgets_values": [
@@ -814,12 +760,6 @@
     }
    ],
    "properties": {
-    "cnr_id": "comfy-core",
-    "ver": "0.45.0",
-    "ue_properties": {
-     "widget_ue_connectable": {},
-     "input_ue_unconnectable": {}
-    },
     "Node name for S&R": "LTXVSeparateAVLatent"
    }
   },
@@ -863,12 +803,6 @@
    ],
    "title": "pinned picture + fresh sound",
    "properties": {
-    "cnr_id": "comfy-core",
-    "ver": "0.45.0",
-    "ue_properties": {
-     "widget_ue_connectable": {},
-     "input_ue_unconnectable": {}
-    },
     "Node name for S&R": "LTXVConcatAVLatent"
    }
   },
@@ -910,12 +844,6 @@
    ],
    "title": "PIECE NUMBER",
    "properties": {
-    "cnr_id": "comfy-core",
-    "ver": "0.45.0",
-    "ue_properties": {
-     "widget_ue_connectable": {},
-     "input_ue_unconnectable": {}
-    },
     "Node name for S&R": "PrimitiveInt"
    },
    "widgets_values": [
@@ -966,12 +894,6 @@
    ],
    "title": "FRAMES (17n + 5)",
    "properties": {
-    "cnr_id": "comfy-core",
-    "ver": "0.45.0",
-    "ue_properties": {
-     "widget_ue_connectable": {},
-     "input_ue_unconnectable": {}
-    },
     "Node name for S&R": "PrimitiveInt"
    },
    "widgets_values": [
@@ -1020,12 +942,6 @@
    ],
    "title": "START FRAME in the source",
    "properties": {
-    "cnr_id": "comfy-core",
-    "ver": "0.45.0",
-    "ue_properties": {
-     "widget_ue_connectable": {},
-     "input_ue_unconnectable": {}
-    },
     "Node name for S&R": "PrimitiveInt"
    },
    "widgets_values": [
@@ -1172,16 +1088,10 @@
    ],
    "title": "SOURCE VIDEO (24 fps)",
    "properties": {
-    "cnr_id": "comfyui-videohelpersuite",
-    "ver": "3234937ff5f3ca19068aaba5042771514de2429d",
-    "ue_properties": {
-     "widget_ue_connectable": {},
-     "input_ue_unconnectable": {}
-    },
     "Node name for S&R": "VHS_LoadVideo"
    },
    "widgets_values": {
-    "video": "gta_example/gta_source_788x444.mp4",
+    "video": "h3sbs_gta_source.mp4",
     "force_rate": 24,
     "custom_width": 0,
     "custom_height": 0,
@@ -1194,7 +1104,7 @@
      "hidden": false,
      "paused": false,
      "params": {
-      "filename": "gta_example/gta_source_788x444.mp4",
+      "filename": "h3sbs_gta_source.mp4",
       "type": "input",
       "format": "video/mp4",
       "force_rate": 24,
@@ -1207,7 +1117,7 @@
     }
    },
    "widgets_values_named": {
-    "video": "gta_example/gta_source_788x444.mp4",
+    "video": "h3sbs_gta_source.mp4",
     "force_rate": 24,
     "custom_width": 0,
     "custom_height": 0,
@@ -1220,7 +1130,7 @@
      "hidden": false,
      "paused": false,
      "params": {
-      "filename": "gta_example/gta_source_788x444.mp4",
+      "filename": "h3sbs_gta_source.mp4",
       "type": "input",
       "format": "video/mp4",
       "force_rate": 24,
@@ -1285,20 +1195,14 @@
    ],
    "title": "PICTURE 1: character sheet",
    "properties": {
-    "cnr_id": "comfy-core",
-    "ver": "0.45.0",
-    "ue_properties": {
-     "widget_ue_connectable": {},
-     "input_ue_unconnectable": {}
-    },
     "Node name for S&R": "LoadImage"
    },
    "widgets_values": [
-    "gta_example/geiru_sheet.png",
+    "h3sbs_geiru_sheet.png",
     "image"
    ],
    "widgets_values_named": {
-    "image": "gta_example/geiru_sheet.png",
+    "image": "h3sbs_geiru_sheet.png",
     "upload": "image"
    }
   },
@@ -1354,20 +1258,14 @@
    ],
    "title": "PICTURE 2: piece 2 background stills",
    "properties": {
-    "cnr_id": "comfy-core",
-    "ver": "0.45.0",
-    "ue_properties": {
-     "widget_ue_connectable": {},
-     "input_ue_unconnectable": {}
-    },
     "Node name for S&R": "LoadImage"
    },
    "widgets_values": [
-    "gta_example/stills_piece2.png",
+    "h3sbs_stills_piece2.png",
     "image"
    ],
    "widgets_values_named": {
-    "image": "gta_example/stills_piece2.png",
+    "image": "h3sbs_stills_piece2.png",
     "upload": "image"
    }
   },
@@ -1408,12 +1306,6 @@
    ],
    "title": "PROMPT piece 2 (whole frame, top + bottom)",
    "properties": {
-    "cnr_id": "comfy-core",
-    "ver": "0.45.0",
-    "ue_properties": {
-     "widget_ue_connectable": {},
-     "input_ue_unconnectable": {}
-    },
     "Node name for S&R": "PrimitiveStringMultiline"
    },
    "widgets_values": [
@@ -1460,12 +1352,6 @@
    ],
    "title": "SEED piece 2",
    "properties": {
-    "cnr_id": "comfy-core",
-    "ver": "0.45.0",
-    "ue_properties": {
-     "widget_ue_connectable": {},
-     "input_ue_unconnectable": {}
-    },
     "Node name for S&R": "RandomNoise"
    },
    "widgets_values": [
@@ -1620,12 +1506,6 @@
    ],
    "title": "H3 Reference to Video",
    "properties": {
-    "cnr_id": "comfy-core",
-    "ver": "0.45.0",
-    "ue_properties": {
-     "widget_ue_connectable": {},
-     "input_ue_unconnectable": {}
-    },
     "Node name for S&R": "MiniMaxH3ReferenceToVideo"
    },
    "widgets_values": [
@@ -1682,12 +1562,6 @@
     }
    ],
    "properties": {
-    "cnr_id": "comfy-core",
-    "ver": "0.45.0",
-    "ue_properties": {
-     "widget_ue_connectable": {},
-     "input_ue_unconnectable": {}
-    },
     "Node name for S&R": "LTXVSeparateAVLatent"
    }
   },
@@ -1731,12 +1605,6 @@
    ],
    "title": "pinned picture + fresh sound",
    "properties": {
-    "cnr_id": "comfy-core",
-    "ver": "0.45.0",
-    "ue_properties": {
-     "widget_ue_connectable": {},
-     "input_ue_unconnectable": {}
-    },
     "Node name for S&R": "LTXVConcatAVLatent"
    }
   },
@@ -1778,12 +1646,6 @@
    ],
    "title": "PIECE NUMBER",
    "properties": {
-    "cnr_id": "comfy-core",
-    "ver": "0.45.0",
-    "ue_properties": {
-     "widget_ue_connectable": {},
-     "input_ue_unconnectable": {}
-    },
     "Node name for S&R": "PrimitiveInt"
    },
    "widgets_values": [
@@ -1834,12 +1696,6 @@
    ],
    "title": "FRAMES (17n + 5)",
    "properties": {
-    "cnr_id": "comfy-core",
-    "ver": "0.45.0",
-    "ue_properties": {
-     "widget_ue_connectable": {},
-     "input_ue_unconnectable": {}
-    },
     "Node name for S&R": "PrimitiveInt"
    },
    "widgets_values": [
@@ -1888,12 +1744,6 @@
    ],
    "title": "START FRAME in the source",
    "properties": {
-    "cnr_id": "comfy-core",
-    "ver": "0.45.0",
-    "ue_properties": {
-     "widget_ue_connectable": {},
-     "input_ue_unconnectable": {}
-    },
     "Node name for S&R": "PrimitiveInt"
    },
    "widgets_values": [
@@ -2040,16 +1890,10 @@
    ],
    "title": "SOURCE VIDEO (24 fps)",
    "properties": {
-    "cnr_id": "comfyui-videohelpersuite",
-    "ver": "3234937ff5f3ca19068aaba5042771514de2429d",
-    "ue_properties": {
-     "widget_ue_connectable": {},
-     "input_ue_unconnectable": {}
-    },
     "Node name for S&R": "VHS_LoadVideo"
    },
    "widgets_values": {
-    "video": "gta_example/gta_source_788x444.mp4",
+    "video": "h3sbs_gta_source.mp4",
     "force_rate": 24,
     "custom_width": 0,
     "custom_height": 0,
@@ -2062,7 +1906,7 @@
      "hidden": false,
      "paused": false,
      "params": {
-      "filename": "gta_example/gta_source_788x444.mp4",
+      "filename": "h3sbs_gta_source.mp4",
       "type": "input",
       "format": "video/mp4",
       "force_rate": 24,
@@ -2075,7 +1919,7 @@
     }
    },
    "widgets_values_named": {
-    "video": "gta_example/gta_source_788x444.mp4",
+    "video": "h3sbs_gta_source.mp4",
     "force_rate": 24,
     "custom_width": 0,
     "custom_height": 0,
@@ -2088,7 +1932,7 @@
      "hidden": false,
      "paused": false,
      "params": {
-      "filename": "gta_example/gta_source_788x444.mp4",
+      "filename": "h3sbs_gta_source.mp4",
       "type": "input",
       "format": "video/mp4",
       "force_rate": 24,
@@ -2153,20 +1997,14 @@
    ],
    "title": "PICTURE 1: character sheet",
    "properties": {
-    "cnr_id": "comfy-core",
-    "ver": "0.45.0",
-    "ue_properties": {
-     "widget_ue_connectable": {},
-     "input_ue_unconnectable": {}
-    },
     "Node name for S&R": "LoadImage"
    },
    "widgets_values": [
-    "gta_example/geiru_sheet.png",
+    "h3sbs_geiru_sheet.png",
     "image"
    ],
    "widgets_values_named": {
-    "image": "gta_example/geiru_sheet.png",
+    "image": "h3sbs_geiru_sheet.png",
     "upload": "image"
    }
   },
@@ -2222,20 +2060,14 @@
    ],
    "title": "PICTURE 2: piece 3 background stills",
    "properties": {
-    "cnr_id": "comfy-core",
-    "ver": "0.45.0",
-    "ue_properties": {
-     "widget_ue_connectable": {},
-     "input_ue_unconnectable": {}
-    },
     "Node name for S&R": "LoadImage"
    },
    "widgets_values": [
-    "gta_example/stills_piece3.png",
+    "h3sbs_stills_piece3.png",
     "image"
    ],
    "widgets_values_named": {
-    "image": "gta_example/stills_piece3.png",
+    "image": "h3sbs_stills_piece3.png",
     "upload": "image"
    }
   },
@@ -2276,12 +2108,6 @@
    ],
    "title": "PROMPT piece 3 (whole frame, top + bottom)",
    "properties": {
-    "cnr_id": "comfy-core",
-    "ver": "0.45.0",
-    "ue_properties": {
-     "widget_ue_connectable": {},
-     "input_ue_unconnectable": {}
-    },
     "Node name for S&R": "PrimitiveStringMultiline"
    },
    "widgets_values": [
@@ -2328,12 +2154,6 @@
    ],
    "title": "SEED piece 3",
    "properties": {
-    "cnr_id": "comfy-core",
-    "ver": "0.45.0",
-    "ue_properties": {
-     "widget_ue_connectable": {},
-     "input_ue_unconnectable": {}
-    },
     "Node name for S&R": "RandomNoise"
    },
    "widgets_values": [
@@ -2488,12 +2308,6 @@
    ],
    "title": "H3 Reference to Video",
    "properties": {
-    "cnr_id": "comfy-core",
-    "ver": "0.45.0",
-    "ue_properties": {
-     "widget_ue_connectable": {},
-     "input_ue_unconnectable": {}
-    },
     "Node name for S&R": "MiniMaxH3ReferenceToVideo"
    },
    "widgets_values": [
@@ -2550,12 +2364,6 @@
     }
    ],
    "properties": {
-    "cnr_id": "comfy-core",
-    "ver": "0.45.0",
-    "ue_properties": {
-     "widget_ue_connectable": {},
-     "input_ue_unconnectable": {}
-    },
     "Node name for S&R": "LTXVSeparateAVLatent"
    }
   },
@@ -2599,12 +2407,6 @@
    ],
    "title": "pinned picture + fresh sound",
    "properties": {
-    "cnr_id": "comfy-core",
-    "ver": "0.45.0",
-    "ue_properties": {
-     "widget_ue_connectable": {},
-     "input_ue_unconnectable": {}
-    },
     "Node name for S&R": "LTXVConcatAVLatent"
    }
   },
@@ -2907,7 +2709,7 @@
   },
   {
    "id": 128,
-   "type": "4b83ffb7-f961-4692-8d45-119bb4832293",
+   "type": "98a006ec-8a1a-4962-81e9-af5fda8a7b2c",
    "pos": [
     1200,
     0
@@ -2990,18 +2792,12 @@
    ],
    "title": "Models: FL2VA + Pika turbo, 16 GB + speed patches",
    "properties": {
-    "cnr_id": "comfy-core",
-    "ver": "0.45.0",
-    "ue_properties": {
-     "widget_ue_connectable": {},
-     "input_ue_unconnectable": {}
-    },
     "previewExposures": []
    }
   },
   {
    "id": 129,
-   "type": "b80801e4-8096-44a4-84e1-ce7bd8b6a6aa",
+   "type": "346993ed-676c-4d23-a2ed-9ccd297504e5",
    "pos": [
     1660,
     0
@@ -3048,12 +2844,6 @@
    ],
    "title": "Piece 1 canvas: source in the top strip, pinned",
    "properties": {
-    "cnr_id": "comfy-core",
-    "ver": "0.45.0",
-    "ue_properties": {
-     "widget_ue_connectable": {},
-     "input_ue_unconnectable": {}
-    },
     "previewExposures": []
    },
    "widgets_values": [
@@ -3065,7 +2855,7 @@
   },
   {
    "id": 130,
-   "type": "dc7f9bf9-05cc-44eb-800b-f3e4c519a993",
+   "type": "7730c039-284e-4949-b934-3bee72c5512e",
    "pos": [
     2580,
     0
@@ -3119,18 +2909,12 @@
    ],
    "title": "Piece 1 Geiru chain: continue from the piece before, keystone from piece 1",
    "properties": {
-    "cnr_id": "comfy-core",
-    "ver": "0.45.0",
-    "ue_properties": {
-     "widget_ue_connectable": {},
-     "input_ue_unconnectable": {}
-    },
     "previewExposures": []
    }
   },
   {
    "id": 131,
-   "type": "e83bb458-45e9-4d67-85dc-df66ff3ca8a3",
+   "type": "14452aac-6925-4703-af6d-3a4fcb455c90",
    "pos": [
     3040,
     0
@@ -3194,18 +2978,12 @@
    ],
    "title": "Piece 1 sample: lcm, 6 steps, no CFG",
    "properties": {
-    "cnr_id": "comfy-core",
-    "ver": "0.45.0",
-    "ue_properties": {
-     "widget_ue_connectable": {},
-     "input_ue_unconnectable": {}
-    },
     "previewExposures": []
    }
   },
   {
    "id": 132,
-   "type": "e0239f4f-7deb-426a-b4ac-603f91d47131",
+   "type": "c2b81c9f-9fc3-45ac-9886-f78d1807a5ee",
    "pos": [
     3500,
     0
@@ -3265,18 +3043,12 @@
    ],
    "title": "Piece 1 save: this piece's video",
    "properties": {
-    "cnr_id": "comfy-core",
-    "ver": "0.45.0",
-    "ue_properties": {
-     "widget_ue_connectable": {},
-     "input_ue_unconnectable": {}
-    },
     "previewExposures": []
    }
   },
   {
    "id": 133,
-   "type": "85abda7a-5299-4489-9f18-aa1773105e31",
+   "type": "b4242fc5-45b6-4375-aef8-c7f694fbaa2a",
    "pos": [
     1660,
     1000
@@ -3323,12 +3095,6 @@
    ],
    "title": "Piece 2 canvas: source in the top strip, pinned",
    "properties": {
-    "cnr_id": "comfy-core",
-    "ver": "0.45.0",
-    "ue_properties": {
-     "widget_ue_connectable": {},
-     "input_ue_unconnectable": {}
-    },
     "previewExposures": []
    },
    "widgets_values": [
@@ -3340,7 +3106,7 @@
   },
   {
    "id": 134,
-   "type": "af22a37e-f74e-40a9-a341-217d1c1ddac9",
+   "type": "7779fd90-32f2-40cf-a171-03b3798858ef",
    "pos": [
     2580,
     1000
@@ -3401,18 +3167,12 @@
    ],
    "title": "Piece 2 Geiru chain: continue from the piece before, keystone from piece 1",
    "properties": {
-    "cnr_id": "comfy-core",
-    "ver": "0.45.0",
-    "ue_properties": {
-     "widget_ue_connectable": {},
-     "input_ue_unconnectable": {}
-    },
     "previewExposures": []
    }
   },
   {
    "id": 135,
-   "type": "e1fced62-5b9d-4445-9c9e-cb887e1f8aa3",
+   "type": "123f55d3-ce59-4d7c-9fef-d16d95749ae8",
    "pos": [
     3040,
     1000
@@ -3475,18 +3235,12 @@
    ],
    "title": "Piece 2 sample: lcm, 6 steps, no CFG",
    "properties": {
-    "cnr_id": "comfy-core",
-    "ver": "0.45.0",
-    "ue_properties": {
-     "widget_ue_connectable": {},
-     "input_ue_unconnectable": {}
-    },
     "previewExposures": []
    }
   },
   {
    "id": 136,
-   "type": "4a791fea-4ee0-43a3-9e08-bc2df047ca55",
+   "type": "267511d8-4add-447b-af18-adc561ccddf3",
    "pos": [
     3500,
     1000
@@ -3546,18 +3300,12 @@
    ],
    "title": "Piece 2 save: this piece's video",
    "properties": {
-    "cnr_id": "comfy-core",
-    "ver": "0.45.0",
-    "ue_properties": {
-     "widget_ue_connectable": {},
-     "input_ue_unconnectable": {}
-    },
     "previewExposures": []
    }
   },
   {
    "id": 137,
-   "type": "93266c7c-643f-4568-806f-57b3d620bcc7",
+   "type": "7138565b-88c6-4682-8e22-1f60d42bb01b",
    "pos": [
     1660,
     2000
@@ -3604,12 +3352,6 @@
    ],
    "title": "Piece 3 canvas: source in the top strip, pinned",
    "properties": {
-    "cnr_id": "comfy-core",
-    "ver": "0.45.0",
-    "ue_properties": {
-     "widget_ue_connectable": {},
-     "input_ue_unconnectable": {}
-    },
     "previewExposures": []
    },
    "widgets_values": [
@@ -3621,7 +3363,7 @@
   },
   {
    "id": 138,
-   "type": "49b8e738-03f6-47e6-9292-e6a8f0c1983c",
+   "type": "a64147d2-0086-45d8-a26d-3fe88beb2530",
    "pos": [
     2580,
     2000
@@ -3690,18 +3432,12 @@
    ],
    "title": "Piece 3 Geiru chain: continue from the piece before, keystone from piece 1",
    "properties": {
-    "cnr_id": "comfy-core",
-    "ver": "0.45.0",
-    "ue_properties": {
-     "widget_ue_connectable": {},
-     "input_ue_unconnectable": {}
-    },
     "previewExposures": []
    }
   },
   {
    "id": 139,
-   "type": "0164d547-44ee-4828-855e-170e81f5fb80",
+   "type": "7ebdfb98-a816-45dd-b80b-ccd6408f8812",
    "pos": [
     3040,
     2000
@@ -3763,18 +3499,12 @@
    ],
    "title": "Piece 3 sample: lcm, 6 steps, no CFG",
    "properties": {
-    "cnr_id": "comfy-core",
-    "ver": "0.45.0",
-    "ue_properties": {
-     "widget_ue_connectable": {},
-     "input_ue_unconnectable": {}
-    },
     "previewExposures": []
    }
   },
   {
    "id": 140,
-   "type": "2ffab9f7-93a0-4ecf-aff9-72ab1374e4f0",
+   "type": "595ff501-7a67-4360-8f17-f87670f5db36",
    "pos": [
     3500,
     2000
@@ -3834,18 +3564,12 @@
    ],
    "title": "Piece 3 save: this piece's video",
    "properties": {
-    "cnr_id": "comfy-core",
-    "ver": "0.45.0",
-    "ue_properties": {
-     "widget_ue_connectable": {},
-     "input_ue_unconnectable": {}
-    },
     "previewExposures": []
    }
   },
   {
    "id": 141,
-   "type": "ec121498-8fd1-402c-97c4-07c45e627694",
+   "type": "ea3d5840-f17c-4cfc-9ff4-e0f7a588b2dd",
    "pos": [
     3960,
     2000
@@ -3898,12 +3622,6 @@
    "outputs": [],
    "title": "Join: the 3 pieces back to back with their sound",
    "properties": {
-    "cnr_id": "comfy-core",
-    "ver": "0.45.0",
-    "ue_properties": {
-     "widget_ue_connectable": {},
-     "input_ue_unconnectable": {}
-    },
     "previewExposures": []
    }
   }
@@ -4899,7 +4617,7 @@
  "definitions": {
   "subgraphs": [
    {
-    "id": "4b83ffb7-f961-4692-8d45-119bb4832293",
+    "id": "98a006ec-8a1a-4962-81e9-af5fda8a7b2c",
     "version": 1,
     "state": {
      "lastGroupId": 20,
@@ -4931,7 +4649,7 @@
     "inputs": [],
     "outputs": [
      {
-      "id": "46574424-fe29-421e-9a9d-f65fcba37b1d",
+      "id": "917a30e1-f966-4524-8a7a-419f6cda63d6",
       "name": "model",
       "type": "MODEL",
       "linkIds": [
@@ -4944,7 +4662,7 @@
       ]
      },
      {
-      "id": "26b5bf58-fcb8-4129-b737-14cc7c1977ac",
+      "id": "3838bd41-c328-4d16-b023-54d77b4a6aeb",
       "name": "CLIP",
       "type": "CLIP",
       "linkIds": [
@@ -4957,7 +4675,7 @@
       ]
      },
      {
-      "id": "3d81ba15-94b5-4040-a36c-524a9f39bbfe",
+      "id": "8e81a931-09f1-48bf-be15-a7e263e945c4",
       "name": "VAE",
       "type": "VAE",
       "linkIds": [
@@ -4970,7 +4688,7 @@
       ]
      },
      {
-      "id": "619af369-013e-4cfa-b95f-e9f92133854c",
+      "id": "b10999d1-0919-4dd2-9d21-19dcfa41fc4e",
       "name": "VAE_1",
       "type": "VAE",
       "linkIds": [
@@ -4983,7 +4701,7 @@
       ]
      },
      {
-      "id": "4cbdc53f-4716-4fa5-83d5-06cecfc2bffe",
+      "id": "2a202f2d-0da4-4e9b-8eb1-b062028b68f2",
       "name": "SAMPLER",
       "type": "SAMPLER",
       "linkIds": [
@@ -4996,7 +4714,7 @@
       ]
      },
      {
-      "id": "755f5cb1-8533-4a0c-8331-3f134bba1389",
+      "id": "8f6530e4-5dbe-431e-896b-7e5e3a8d9013",
       "name": "SIGMAS",
       "type": "SIGMAS",
       "linkIds": [
@@ -5056,12 +4774,6 @@
        }
       ],
       "properties": {
-       "cnr_id": "comfy-core",
-       "ver": "0.45.0",
-       "ue_properties": {
-        "widget_ue_connectable": {},
-        "input_ue_unconnectable": {}
-       },
        "Node name for S&R": "UNETLoader"
       },
       "widgets_values": [
@@ -5125,12 +4837,6 @@
       ],
       "title": "Pika flex turbo (FL2VA)",
       "properties": {
-       "cnr_id": "comfy-core",
-       "ver": "0.45.0",
-       "ue_properties": {
-        "widget_ue_connectable": {},
-        "input_ue_unconnectable": {}
-       },
        "Node name for S&R": "LoraLoaderModelOnly"
       },
       "widgets_values": [
@@ -5193,12 +4899,6 @@
        }
       ],
       "properties": {
-       "cnr_id": "comfyui-kjnodes",
-       "ver": "57105374f47d0fbb49c9c3926fb981702e0a4b5c",
-       "ue_properties": {
-        "widget_ue_connectable": {},
-        "input_ue_unconnectable": {}
-       },
        "Node name for S&R": "MiniMaxChunkFeedForward"
       },
       "widgets_values": [
@@ -5253,12 +4953,6 @@
       ],
       "title": "head_chunks 14: Keystone Attention fits in 16 GB",
       "properties": {
-       "cnr_id": "comfyui-kjnodes",
-       "ver": "57105374f47d0fbb49c9c3926fb981702e0a4b5c",
-       "ue_properties": {
-        "widget_ue_connectable": {},
-        "input_ue_unconnectable": {}
-       },
        "Node name for S&R": "MiniMaxLowVRAMAttention"
       },
       "widgets_values": [
@@ -5302,12 +4996,6 @@
       ],
       "title": "Sage attention (dense steps)",
       "properties": {
-       "cnr_id": "comfyui-kjnodes",
-       "ver": "57105374f47d0fbb49c9c3926fb981702e0a4b5c",
-       "ue_properties": {
-        "widget_ue_connectable": {},
-        "input_ue_unconnectable": {}
-       },
        "Node name for S&R": "MiniMaxH3MemoryEfficientSageAttentionPatch"
       }
      },
@@ -5426,12 +5114,6 @@
       ],
       "title": "sparse attention on the middle steps (speed)",
       "properties": {
-       "cnr_id": "comfy-core",
-       "ver": "0.45.0",
-       "ue_properties": {
-        "widget_ue_connectable": {},
-        "input_ue_unconnectable": {}
-       },
        "Node name for S&R": "BlockSparseAttention"
       },
       "widgets_values": [
@@ -5512,12 +5194,6 @@
        }
       ],
       "properties": {
-       "cnr_id": "comfy-core",
-       "ver": "0.45.0",
-       "ue_properties": {
-        "widget_ue_connectable": {},
-        "input_ue_unconnectable": {}
-       },
        "Node name for S&R": "CLIPLoader"
       },
       "widgets_values": [
@@ -5567,12 +5243,6 @@
        }
       ],
       "properties": {
-       "cnr_id": "comfy-core",
-       "ver": "0.45.0",
-       "ue_properties": {
-        "widget_ue_connectable": {},
-        "input_ue_unconnectable": {}
-       },
        "Node name for S&R": "VAELoader"
       },
       "widgets_values": [
@@ -5618,12 +5288,6 @@
        }
       ],
       "properties": {
-       "cnr_id": "comfy-core",
-       "ver": "0.45.0",
-       "ue_properties": {
-        "widget_ue_connectable": {},
-        "input_ue_unconnectable": {}
-       },
        "Node name for S&R": "VAELoader"
       },
       "widgets_values": [
@@ -5669,12 +5333,6 @@
        }
       ],
       "properties": {
-       "cnr_id": "comfy-core",
-       "ver": "0.45.0",
-       "ue_properties": {
-        "widget_ue_connectable": {},
-        "input_ue_unconnectable": {}
-       },
        "Node name for S&R": "KSamplerSelect"
       },
       "widgets_values": [
@@ -5721,12 +5379,6 @@
       ],
       "title": "6 turbo steps",
       "properties": {
-       "cnr_id": "comfy-core",
-       "ver": "0.45.0",
-       "ue_properties": {
-        "widget_ue_connectable": {},
-        "input_ue_unconnectable": {}
-       },
        "Node name for S&R": "ManualSigmas"
       },
       "widgets_values": [
@@ -5831,7 +5483,7 @@
     "extra": {}
    },
    {
-    "id": "b80801e4-8096-44a4-84e1-ce7bd8b6a6aa",
+    "id": "346993ed-676c-4d23-a2ed-9ccd297504e5",
     "version": 1,
     "state": {
      "lastGroupId": 20,
@@ -5862,7 +5514,7 @@
     },
     "inputs": [
      {
-      "id": "2cee63a3-3a51-4017-8f6b-435c8d844b4c",
+      "id": "a6a14381-b141-4a5b-93b6-fc89887afe6e",
       "name": "image",
       "type": "IMAGE",
       "linkIds": [
@@ -5875,7 +5527,7 @@
       ]
      },
      {
-      "id": "a0657b0e-d297-4b62-9ac8-a20cbe80d26c",
+      "id": "71eea178-7a8e-47eb-9a3b-ef502ffd5080",
       "name": "batch_size",
       "type": "INT",
       "linkIds": [
@@ -5889,7 +5541,7 @@
       ]
      },
      {
-      "id": "67da488b-b4f0-4e33-bd02-f46be0a9fef6",
+      "id": "c5ff59db-b16b-4a26-aafe-6a85aa7a5128",
       "name": "vae",
       "type": "VAE",
       "linkIds": [
@@ -5904,7 +5556,7 @@
     ],
     "outputs": [
      {
-      "id": "941c4e3b-80b8-42a0-80d7-5af3ad3fb41f",
+      "id": "441d8c7e-8317-452b-9bf5-dd3e24dae184",
       "name": "LATENT",
       "type": "LATENT",
       "linkIds": [
@@ -5989,12 +5641,6 @@
       ],
       "title": "source into a 788x444 box",
       "properties": {
-       "cnr_id": "comfy-core",
-       "ver": "0.45.0",
-       "ue_properties": {
-        "widget_ue_connectable": {},
-        "input_ue_unconnectable": {}
-       },
        "Node name for S&R": "ImageScale"
       },
       "widgets_values": [
@@ -6074,12 +5720,6 @@
       ],
       "title": "black canvas",
       "properties": {
-       "cnr_id": "comfy-core",
-       "ver": "0.45.0",
-       "ue_properties": {
-        "widget_ue_connectable": {},
-        "input_ue_unconnectable": {}
-       },
        "Node name for S&R": "EmptyImage"
       },
       "widgets_values": [
@@ -6169,12 +5809,6 @@
       ],
       "title": "source into the top strip",
       "properties": {
-       "cnr_id": "comfy-core",
-       "ver": "0.45.0",
-       "ue_properties": {
-        "widget_ue_connectable": {},
-        "input_ue_unconnectable": {}
-       },
        "Node name for S&R": "ImageCompositeMasked"
       },
       "widgets_values": [
@@ -6252,12 +5886,6 @@
       ],
       "title": "white line",
       "properties": {
-       "cnr_id": "comfy-core",
-       "ver": "0.45.0",
-       "ue_properties": {
-        "widget_ue_connectable": {},
-        "input_ue_unconnectable": {}
-       },
        "Node name for S&R": "EmptyImage"
       },
       "widgets_values": [
@@ -6347,12 +5975,6 @@
       ],
       "title": "line under it",
       "properties": {
-       "cnr_id": "comfy-core",
-       "ver": "0.45.0",
-       "ue_properties": {
-        "widget_ue_connectable": {},
-        "input_ue_unconnectable": {}
-       },
        "Node name for S&R": "ImageCompositeMasked"
       },
       "widgets_values": [
@@ -6405,12 +6027,6 @@
        }
       ],
       "properties": {
-       "cnr_id": "comfy-core",
-       "ver": "0.45.0",
-       "ue_properties": {
-        "widget_ue_connectable": {},
-        "input_ue_unconnectable": {}
-       },
        "Node name for S&R": "VAEEncode"
       }
      },
@@ -6469,12 +6085,6 @@
       ],
       "title": "redraw everything",
       "properties": {
-       "cnr_id": "comfy-core",
-       "ver": "0.45.0",
-       "ue_properties": {
-        "widget_ue_connectable": {},
-        "input_ue_unconnectable": {}
-       },
        "Node name for S&R": "SolidMask"
       },
       "widgets_values": [
@@ -6543,12 +6153,6 @@
       ],
       "title": "...except the top strip",
       "properties": {
-       "cnr_id": "comfy-core",
-       "ver": "0.45.0",
-       "ue_properties": {
-        "widget_ue_connectable": {},
-        "input_ue_unconnectable": {}
-       },
        "Node name for S&R": "SolidMask"
       },
       "widgets_values": [
@@ -6629,12 +6233,6 @@
       ],
       "title": "side by side mask",
       "properties": {
-       "cnr_id": "comfy-core",
-       "ver": "0.45.0",
-       "ue_properties": {
-        "widget_ue_connectable": {},
-        "input_ue_unconnectable": {}
-       },
        "Node name for S&R": "MaskComposite"
       },
       "widgets_values": [
@@ -6688,12 +6286,6 @@
       ],
       "title": "pin the top strip",
       "properties": {
-       "cnr_id": "comfy-core",
-       "ver": "0.45.0",
-       "ue_properties": {
-        "widget_ue_connectable": {},
-        "input_ue_unconnectable": {}
-       },
        "Node name for S&R": "SetLatentNoiseMask"
       }
      }
@@ -6816,7 +6408,7 @@
     "extra": {}
    },
    {
-    "id": "dc7f9bf9-05cc-44eb-800b-f3e4c519a993",
+    "id": "7730c039-284e-4949-b934-3bee72c5512e",
     "version": 1,
     "state": {
      "lastGroupId": 20,
@@ -6847,7 +6439,7 @@
     },
     "inputs": [
      {
-      "id": "7fbcc755-865f-4434-b443-c6c4f083e692",
+      "id": "5bf5840c-8886-4a0a-9c61-8f7f8a1c7499",
       "name": "latent",
       "type": "LATENT",
       "linkIds": [
@@ -6860,7 +6452,7 @@
       ]
      },
      {
-      "id": "6d35ad6f-a3d2-43f7-a9f1-c2ea62d9e514",
+      "id": "63e5b39c-5747-4668-9257-925bbf131031",
       "name": "shot_number",
       "type": "INT",
       "linkIds": [
@@ -6875,7 +6467,7 @@
       ]
      },
      {
-      "id": "0c927706-e3ca-47d0-b30c-64534a15c275",
+      "id": "3daa6120-d73e-4d52-a094-15a5cd824cc0",
       "name": "model",
       "type": "MODEL",
       "linkIds": [
@@ -6891,7 +6483,7 @@
     ],
     "outputs": [
      {
-      "id": "eec3a3be-045a-48cf-ac6d-03820ee6bc65",
+      "id": "422e55ff-8b44-4f83-a52d-2de9d0a58a01",
       "name": "av_latent",
       "type": "LATENT",
       "linkIds": [
@@ -6904,7 +6496,7 @@
       ]
      },
      {
-      "id": "fccc3416-7c4a-4dd7-be09-dc51c6059fd2",
+      "id": "358c473d-f120-4a25-be3d-da6ff9fdbed5",
       "name": "MODEL",
       "type": "MODEL",
       "linkIds": [
@@ -7039,12 +6631,6 @@
       ],
       "title": "Geiru Context: hold its last 22 frames",
       "properties": {
-       "cnr_id": "geiru-context-suite",
-       "ver": "63e5f610c69ba2cc4999a7e0d692196b3430c02d",
-       "ue_properties": {
-        "widget_ue_connectable": {},
-        "input_ue_unconnectable": {}
-       },
        "Node name for S&R": "H3ClownContextExperimental"
       },
       "widgets_values": [
@@ -7154,12 +6740,6 @@
        }
       ],
       "properties": {
-       "cnr_id": "geiru-context-suite",
-       "ver": "63e5f610c69ba2cc4999a7e0d692196b3430c02d",
-       "ue_properties": {
-        "widget_ue_connectable": {},
-        "input_ue_unconnectable": {}
-       },
        "Node name for S&R": "H3ClownContextNoise"
       },
       "widgets_values": [
@@ -7279,12 +6859,6 @@
       ],
       "title": "Geiru Keystone: piece 1's first frame",
       "properties": {
-       "cnr_id": "geiru-context-suite",
-       "ver": "63e5f610c69ba2cc4999a7e0d692196b3430c02d",
-       "ue_properties": {
-        "widget_ue_connectable": {},
-        "input_ue_unconnectable": {}
-       },
        "Node name for S&R": "H3ClownKeyframe"
       },
       "widgets_values": [
@@ -7386,12 +6960,6 @@
        }
       ],
       "properties": {
-       "cnr_id": "geiru-context-suite",
-       "ver": "63e5f610c69ba2cc4999a7e0d692196b3430c02d",
-       "ue_properties": {
-        "widget_ue_connectable": {},
-        "input_ue_unconnectable": {}
-       },
        "Node name for S&R": "GeiruKeystoneAttention"
       },
       "widgets_values": [
@@ -7506,7 +7074,7 @@
     "extra": {}
    },
    {
-    "id": "e83bb458-45e9-4d67-85dc-df66ff3ca8a3",
+    "id": "14452aac-6925-4703-af6d-3a4fcb455c90",
     "version": 1,
     "state": {
      "lastGroupId": 20,
@@ -7537,7 +7105,7 @@
     },
     "inputs": [
      {
-      "id": "e27f9397-90cc-4448-b636-da1149e38d54",
+      "id": "2c8644c1-ebb2-47d6-b3b3-0832b7231dc2",
       "name": "model",
       "type": "MODEL",
       "linkIds": [
@@ -7550,7 +7118,7 @@
       ]
      },
      {
-      "id": "43aa0887-0ffe-477f-b974-29126be49e7b",
+      "id": "96e5823b-8bd5-455e-832a-71c8d5b3b007",
       "name": "conditioning",
       "type": "CONDITIONING",
       "linkIds": [
@@ -7563,7 +7131,7 @@
       ]
      },
      {
-      "id": "07b0dba5-e431-466d-8014-acf7cde3cfe7",
+      "id": "ed9be8f9-bf38-4961-8ffe-5e5a1417de03",
       "name": "noise",
       "type": "NOISE",
       "linkIds": [
@@ -7576,7 +7144,7 @@
       ]
      },
      {
-      "id": "84866e3e-ab92-4b51-a87d-51d4a22e9471",
+      "id": "65da05d0-cd7c-4d2e-ba6e-f3392f253841",
       "name": "sampler",
       "type": "SAMPLER",
       "linkIds": [
@@ -7589,7 +7157,7 @@
       ]
      },
      {
-      "id": "2541120b-240d-4027-803f-1b51be9b9291",
+      "id": "4efb4515-6767-4fc7-9723-4707ee017ae7",
       "name": "sigmas",
       "type": "SIGMAS",
       "linkIds": [
@@ -7602,7 +7170,7 @@
       ]
      },
      {
-      "id": "775b3fce-d99d-4bbf-a5b3-f26dc84af173",
+      "id": "adf61020-2064-4e45-b093-816dac8582fe",
       "name": "latent_image",
       "type": "LATENT",
       "linkIds": [
@@ -7617,7 +7185,7 @@
     ],
     "outputs": [
      {
-      "id": "46c0a471-0cc4-4d5a-9e36-446231ebc482",
+      "id": "0fc6cda1-b07d-46bc-92f6-a86c73f34a50",
       "name": "output",
       "type": "LATENT",
       "linkIds": [
@@ -7671,12 +7239,6 @@
        }
       ],
       "properties": {
-       "cnr_id": "comfy-core",
-       "ver": "0.45.0",
-       "ue_properties": {
-        "widget_ue_connectable": {},
-        "input_ue_unconnectable": {}
-       },
        "Node name for S&R": "BasicGuider"
       }
      },
@@ -7743,12 +7305,6 @@
        }
       ],
       "properties": {
-       "cnr_id": "comfy-core",
-       "ver": "0.45.0",
-       "ue_properties": {
-        "widget_ue_connectable": {},
-        "input_ue_unconnectable": {}
-       },
        "Node name for S&R": "SamplerCustomAdvanced"
       }
      }
@@ -7823,7 +7379,7 @@
     "extra": {}
    },
    {
-    "id": "e0239f4f-7deb-426a-b4ac-603f91d47131",
+    "id": "c2b81c9f-9fc3-45ac-9886-f78d1807a5ee",
     "version": 1,
     "state": {
      "lastGroupId": 20,
@@ -7854,7 +7410,7 @@
     },
     "inputs": [
      {
-      "id": "8bff4bd1-d3ff-4e33-8cf6-e47a17412067",
+      "id": "228acba1-a351-49b4-8923-6c0bf5d47926",
       "name": "av_latent",
       "type": "LATENT",
       "linkIds": [
@@ -7867,7 +7423,7 @@
       ]
      },
      {
-      "id": "3839cd9b-b16b-4e5b-9eb6-6ce8a2c2aefb",
+      "id": "e6fcb2ef-c233-4dee-8069-13bbee3c20b5",
       "name": "vae",
       "type": "VAE",
       "linkIds": [
@@ -7880,7 +7436,7 @@
       ]
      },
      {
-      "id": "1c1eb134-fe24-4a0c-aecf-699db25e7d79",
+      "id": "c330dfa1-a00e-443d-ba06-dc41278615d5",
       "name": "audio",
       "type": "AUDIO",
       "linkIds": [
@@ -7894,7 +7450,7 @@
       ]
      },
      {
-      "id": "c599a75f-d1d2-4aca-9918-c49986e1b5a5",
+      "id": "9d92b354-12ab-48a8-8fc1-a551b52b90a8",
       "name": "shot_number",
       "type": "INT",
       "linkIds": [
@@ -7910,7 +7466,7 @@
     ],
     "outputs": [
      {
-      "id": "6de26f55-c7b7-4501-ba81-a038a2b79b0b",
+      "id": "bc2122bf-83fd-45bb-a1f0-4fa6d8395e1a",
       "name": "images",
       "type": "IMAGE",
       "linkIds": [
@@ -7923,7 +7479,7 @@
       ]
      },
      {
-      "id": "bee729df-63aa-4db6-94d3-452a86fe0ab5",
+      "id": "70e3076a-c82b-4f53-a250-53ba2d61c2de",
       "name": "audio",
       "type": "AUDIO",
       "linkIds": [
@@ -7977,12 +7533,6 @@
        }
       ],
       "properties": {
-       "cnr_id": "comfy-core",
-       "ver": "0.45.0",
-       "ue_properties": {
-        "widget_ue_connectable": {},
-        "input_ue_unconnectable": {}
-       },
        "Node name for S&R": "LTXVSeparateAVLatent"
       }
      },
@@ -8025,12 +7575,6 @@
        }
       ],
       "properties": {
-       "cnr_id": "comfy-core",
-       "ver": "0.45.0",
-       "ue_properties": {
-        "widget_ue_connectable": {},
-        "input_ue_unconnectable": {}
-       },
        "Node name for S&R": "VAEDecode"
       }
      },
@@ -8104,12 +7648,6 @@
       ],
       "title": "rendered side only",
       "properties": {
-       "cnr_id": "comfy-core",
-       "ver": "0.45.0",
-       "ue_properties": {
-        "widget_ue_connectable": {},
-        "input_ue_unconnectable": {}
-       },
        "Node name for S&R": "ImageCrop"
       },
       "widgets_values": [
@@ -8240,12 +7778,6 @@
       ],
       "title": "cut the 22 frames shared with the piece before",
       "properties": {
-       "cnr_id": "geiru-context-suite",
-       "ver": "63e5f610c69ba2cc4999a7e0d692196b3430c02d",
-       "ue_properties": {
-        "widget_ue_connectable": {},
-        "input_ue_unconnectable": {}
-       },
        "Node name for S&R": "GeiruH3ContextTrimExperimental"
       },
       "widgets_values": [
@@ -8355,12 +7887,6 @@
       ],
       "title": "with the source sound",
       "properties": {
-       "cnr_id": "comfy-core",
-       "ver": "0.45.0",
-       "ue_properties": {
-        "widget_ue_connectable": {},
-        "input_ue_unconnectable": {}
-       },
        "Node name for S&R": "CreateVideo"
       },
       "widgets_values": [
@@ -8446,15 +7972,7 @@
        }
       ],
       "title": "piece video",
-      "properties": {
-       "cnr_id": "comfy-core",
-       "ver": "0.45.0",
-       "ue_properties": {
-        "widget_ue_connectable": {},
-        "input_ue_unconnectable": {}
-       },
-       "Node name for S&R": "SaveVideo"
-      },
+      "properties": {},
       "widgets_values": [
        "video/gta_side_by_side/piece1",
        "auto",
@@ -8571,7 +8089,7 @@
     "extra": {}
    },
    {
-    "id": "85abda7a-5299-4489-9f18-aa1773105e31",
+    "id": "b4242fc5-45b6-4375-aef8-c7f694fbaa2a",
     "version": 1,
     "state": {
      "lastGroupId": 20,
@@ -8602,7 +8120,7 @@
     },
     "inputs": [
      {
-      "id": "91b8eadc-8780-4755-9a62-9839edcee3a2",
+      "id": "4242ffdc-d8c0-4bcc-82db-7d5dcd108ade",
       "name": "image",
       "type": "IMAGE",
       "linkIds": [
@@ -8615,7 +8133,7 @@
       ]
      },
      {
-      "id": "0851a026-2bcd-4584-878a-3570e5de1922",
+      "id": "dd8454fe-3574-4fa7-9b67-957550673aa1",
       "name": "batch_size",
       "type": "INT",
       "linkIds": [
@@ -8629,7 +8147,7 @@
       ]
      },
      {
-      "id": "124d03b5-f8dd-4a51-be04-401c4bbb53fe",
+      "id": "cd5091c1-3bc4-4ac6-9cee-23dc7b237d65",
       "name": "vae",
       "type": "VAE",
       "linkIds": [
@@ -8644,7 +8162,7 @@
     ],
     "outputs": [
      {
-      "id": "4249dfe7-2576-488e-ba4a-1c0ad2a4c23c",
+      "id": "a0fb2b13-824e-4889-afff-f8b222e9c28f",
       "name": "LATENT",
       "type": "LATENT",
       "linkIds": [
@@ -8729,12 +8247,6 @@
       ],
       "title": "source into a 788x444 box",
       "properties": {
-       "cnr_id": "comfy-core",
-       "ver": "0.45.0",
-       "ue_properties": {
-        "widget_ue_connectable": {},
-        "input_ue_unconnectable": {}
-       },
        "Node name for S&R": "ImageScale"
       },
       "widgets_values": [
@@ -8814,12 +8326,6 @@
       ],
       "title": "black canvas",
       "properties": {
-       "cnr_id": "comfy-core",
-       "ver": "0.45.0",
-       "ue_properties": {
-        "widget_ue_connectable": {},
-        "input_ue_unconnectable": {}
-       },
        "Node name for S&R": "EmptyImage"
       },
       "widgets_values": [
@@ -8909,12 +8415,6 @@
       ],
       "title": "source into the top strip",
       "properties": {
-       "cnr_id": "comfy-core",
-       "ver": "0.45.0",
-       "ue_properties": {
-        "widget_ue_connectable": {},
-        "input_ue_unconnectable": {}
-       },
        "Node name for S&R": "ImageCompositeMasked"
       },
       "widgets_values": [
@@ -8992,12 +8492,6 @@
       ],
       "title": "white line",
       "properties": {
-       "cnr_id": "comfy-core",
-       "ver": "0.45.0",
-       "ue_properties": {
-        "widget_ue_connectable": {},
-        "input_ue_unconnectable": {}
-       },
        "Node name for S&R": "EmptyImage"
       },
       "widgets_values": [
@@ -9087,12 +8581,6 @@
       ],
       "title": "line under it",
       "properties": {
-       "cnr_id": "comfy-core",
-       "ver": "0.45.0",
-       "ue_properties": {
-        "widget_ue_connectable": {},
-        "input_ue_unconnectable": {}
-       },
        "Node name for S&R": "ImageCompositeMasked"
       },
       "widgets_values": [
@@ -9145,12 +8633,6 @@
        }
       ],
       "properties": {
-       "cnr_id": "comfy-core",
-       "ver": "0.45.0",
-       "ue_properties": {
-        "widget_ue_connectable": {},
-        "input_ue_unconnectable": {}
-       },
        "Node name for S&R": "VAEEncode"
       }
      },
@@ -9209,12 +8691,6 @@
       ],
       "title": "redraw everything",
       "properties": {
-       "cnr_id": "comfy-core",
-       "ver": "0.45.0",
-       "ue_properties": {
-        "widget_ue_connectable": {},
-        "input_ue_unconnectable": {}
-       },
        "Node name for S&R": "SolidMask"
       },
       "widgets_values": [
@@ -9283,12 +8759,6 @@
       ],
       "title": "...except the top strip",
       "properties": {
-       "cnr_id": "comfy-core",
-       "ver": "0.45.0",
-       "ue_properties": {
-        "widget_ue_connectable": {},
-        "input_ue_unconnectable": {}
-       },
        "Node name for S&R": "SolidMask"
       },
       "widgets_values": [
@@ -9369,12 +8839,6 @@
       ],
       "title": "side by side mask",
       "properties": {
-       "cnr_id": "comfy-core",
-       "ver": "0.45.0",
-       "ue_properties": {
-        "widget_ue_connectable": {},
-        "input_ue_unconnectable": {}
-       },
        "Node name for S&R": "MaskComposite"
       },
       "widgets_values": [
@@ -9428,12 +8892,6 @@
       ],
       "title": "pin the top strip",
       "properties": {
-       "cnr_id": "comfy-core",
-       "ver": "0.45.0",
-       "ue_properties": {
-        "widget_ue_connectable": {},
-        "input_ue_unconnectable": {}
-       },
        "Node name for S&R": "SetLatentNoiseMask"
       }
      }
@@ -9556,7 +9014,7 @@
     "extra": {}
    },
    {
-    "id": "af22a37e-f74e-40a9-a341-217d1c1ddac9",
+    "id": "7779fd90-32f2-40cf-a171-03b3798858ef",
     "version": 1,
     "state": {
      "lastGroupId": 20,
@@ -9587,7 +9045,7 @@
     },
     "inputs": [
      {
-      "id": "0ecdee1c-8431-4fc7-ae48-6f3781d2be40",
+      "id": "8dfe5881-ba2f-4342-9731-d71043db6489",
       "name": "latent",
       "type": "LATENT",
       "linkIds": [
@@ -9600,7 +9058,7 @@
       ]
      },
      {
-      "id": "a03ed1ec-c4b4-4a37-ba11-2cbb955f1069",
+      "id": "964faf5f-a2cc-4280-860e-53d3ee105825",
       "name": "shot_number",
       "type": "INT",
       "linkIds": [
@@ -9615,7 +9073,7 @@
       ]
      },
      {
-      "id": "cc073708-c896-450f-a182-20410a09810b",
+      "id": "58df713a-2482-4808-b9d5-17500b4a0ae0",
       "name": "previous_shot",
       "type": "LATENT",
       "linkIds": [
@@ -9630,7 +9088,7 @@
       ]
      },
      {
-      "id": "0ef01ee0-4011-4aea-8014-39ee1a11aa42",
+      "id": "24b61900-b709-4cde-bcc0-bf5d9211aded",
       "name": "model",
       "type": "MODEL",
       "linkIds": [
@@ -9646,7 +9104,7 @@
     ],
     "outputs": [
      {
-      "id": "9bd4eaf0-7305-4a88-b418-cddabfdea03d",
+      "id": "a1422e46-eaf0-432b-9ddc-ef8b09623752",
       "name": "av_latent",
       "type": "LATENT",
       "linkIds": [
@@ -9659,7 +9117,7 @@
       ]
      },
      {
-      "id": "a0c21db2-a73f-4e81-8795-bb81f8a7905d",
+      "id": "30988a67-910c-441b-b1c2-6f6f6556763f",
       "name": "MODEL",
       "type": "MODEL",
       "linkIds": [
@@ -9794,12 +9252,6 @@
       ],
       "title": "Geiru Context: hold its last 22 frames",
       "properties": {
-       "cnr_id": "geiru-context-suite",
-       "ver": "63e5f610c69ba2cc4999a7e0d692196b3430c02d",
-       "ue_properties": {
-        "widget_ue_connectable": {},
-        "input_ue_unconnectable": {}
-       },
        "Node name for S&R": "H3ClownContextExperimental"
       },
       "widgets_values": [
@@ -9909,12 +9361,6 @@
        }
       ],
       "properties": {
-       "cnr_id": "geiru-context-suite",
-       "ver": "63e5f610c69ba2cc4999a7e0d692196b3430c02d",
-       "ue_properties": {
-        "widget_ue_connectable": {},
-        "input_ue_unconnectable": {}
-       },
        "Node name for S&R": "H3ClownContextNoise"
       },
       "widgets_values": [
@@ -10034,12 +9480,6 @@
       ],
       "title": "Geiru Keystone: piece 1's first frame",
       "properties": {
-       "cnr_id": "geiru-context-suite",
-       "ver": "63e5f610c69ba2cc4999a7e0d692196b3430c02d",
-       "ue_properties": {
-        "widget_ue_connectable": {},
-        "input_ue_unconnectable": {}
-       },
        "Node name for S&R": "H3ClownKeyframe"
       },
       "widgets_values": [
@@ -10141,12 +9581,6 @@
        }
       ],
       "properties": {
-       "cnr_id": "geiru-context-suite",
-       "ver": "63e5f610c69ba2cc4999a7e0d692196b3430c02d",
-       "ue_properties": {
-        "widget_ue_connectable": {},
-        "input_ue_unconnectable": {}
-       },
        "Node name for S&R": "GeiruKeystoneAttention"
       },
       "widgets_values": [
@@ -10277,7 +9711,7 @@
     "extra": {}
    },
    {
-    "id": "e1fced62-5b9d-4445-9c9e-cb887e1f8aa3",
+    "id": "123f55d3-ce59-4d7c-9fef-d16d95749ae8",
     "version": 1,
     "state": {
      "lastGroupId": 20,
@@ -10308,7 +9742,7 @@
     },
     "inputs": [
      {
-      "id": "7cb9c81a-62b7-434c-830c-358adea8857a",
+      "id": "531feb50-05d8-4445-9818-2fc7184aa0f6",
       "name": "model",
       "type": "MODEL",
       "linkIds": [
@@ -10321,7 +9755,7 @@
       ]
      },
      {
-      "id": "e7fa4122-dcc6-4e62-9003-18b1d876bd58",
+      "id": "c1ee65b9-884c-406f-b74c-f25d01e6ae6c",
       "name": "conditioning",
       "type": "CONDITIONING",
       "linkIds": [
@@ -10334,7 +9768,7 @@
       ]
      },
      {
-      "id": "d2a13615-a3b5-4551-927b-b0e55ffbf798",
+      "id": "12f6440c-e535-49fd-a7b1-c78e7c231877",
       "name": "noise",
       "type": "NOISE",
       "linkIds": [
@@ -10347,7 +9781,7 @@
       ]
      },
      {
-      "id": "3466aeae-f6d7-4a54-b643-3d636c4bad75",
+      "id": "a61d9d8f-4372-4247-ab8d-c2a4b51703ac",
       "name": "sampler",
       "type": "SAMPLER",
       "linkIds": [
@@ -10360,7 +9794,7 @@
       ]
      },
      {
-      "id": "13f8a375-b019-4198-a7b4-7fdb8f95127a",
+      "id": "501af198-4ac5-4d34-b79e-fd5557c3b07c",
       "name": "sigmas",
       "type": "SIGMAS",
       "linkIds": [
@@ -10373,7 +9807,7 @@
       ]
      },
      {
-      "id": "7f3ac1d9-ffa6-4ec9-b42a-a162a6e29e09",
+      "id": "073a3a10-a79b-4f7e-b280-bace43f34951",
       "name": "latent_image",
       "type": "LATENT",
       "linkIds": [
@@ -10388,7 +9822,7 @@
     ],
     "outputs": [
      {
-      "id": "c185298d-cddb-4111-9fab-51f5e0886809",
+      "id": "d34d782f-aaf7-4966-9877-175131697bf7",
       "name": "output",
       "type": "LATENT",
       "linkIds": [
@@ -10442,12 +9876,6 @@
        }
       ],
       "properties": {
-       "cnr_id": "comfy-core",
-       "ver": "0.45.0",
-       "ue_properties": {
-        "widget_ue_connectable": {},
-        "input_ue_unconnectable": {}
-       },
        "Node name for S&R": "BasicGuider"
       }
      },
@@ -10514,12 +9942,6 @@
        }
       ],
       "properties": {
-       "cnr_id": "comfy-core",
-       "ver": "0.45.0",
-       "ue_properties": {
-        "widget_ue_connectable": {},
-        "input_ue_unconnectable": {}
-       },
        "Node name for S&R": "SamplerCustomAdvanced"
       }
      }
@@ -10594,7 +10016,7 @@
     "extra": {}
    },
    {
-    "id": "4a791fea-4ee0-43a3-9e08-bc2df047ca55",
+    "id": "267511d8-4add-447b-af18-adc561ccddf3",
     "version": 1,
     "state": {
      "lastGroupId": 20,
@@ -10625,7 +10047,7 @@
     },
     "inputs": [
      {
-      "id": "1c1577a2-55f3-4805-ad7a-6d406c91591c",
+      "id": "92a3a386-914f-413f-acda-ad97f3070de8",
       "name": "av_latent",
       "type": "LATENT",
       "linkIds": [
@@ -10638,7 +10060,7 @@
       ]
      },
      {
-      "id": "d5224bbc-bdbf-4e9d-9a66-372e8a81f18c",
+      "id": "93402726-b33b-4137-8fa6-a5b596df3e11",
       "name": "vae",
       "type": "VAE",
       "linkIds": [
@@ -10651,7 +10073,7 @@
       ]
      },
      {
-      "id": "dea8265f-21e8-460c-9844-494c139d44fd",
+      "id": "5c5bf826-802d-4bbf-934f-2850abfe3805",
       "name": "audio",
       "type": "AUDIO",
       "linkIds": [
@@ -10665,7 +10087,7 @@
       ]
      },
      {
-      "id": "81461207-dc50-45e4-8f08-bd83a6847998",
+      "id": "5dc85996-080f-4769-a006-548e022a19af",
       "name": "shot_number",
       "type": "INT",
       "linkIds": [
@@ -10681,7 +10103,7 @@
     ],
     "outputs": [
      {
-      "id": "5521aa73-a05f-4d5c-aaee-d52ccc7ab980",
+      "id": "60e595c8-1680-4c8c-8974-ade014b1da4f",
       "name": "images",
       "type": "IMAGE",
       "linkIds": [
@@ -10694,7 +10116,7 @@
       ]
      },
      {
-      "id": "e02be15b-a542-4231-81e7-47280e6ee524",
+      "id": "97a582a8-bd5b-4d41-b28d-9adf04c8d187",
       "name": "audio",
       "type": "AUDIO",
       "linkIds": [
@@ -10748,12 +10170,6 @@
        }
       ],
       "properties": {
-       "cnr_id": "comfy-core",
-       "ver": "0.45.0",
-       "ue_properties": {
-        "widget_ue_connectable": {},
-        "input_ue_unconnectable": {}
-       },
        "Node name for S&R": "LTXVSeparateAVLatent"
       }
      },
@@ -10796,12 +10212,6 @@
        }
       ],
       "properties": {
-       "cnr_id": "comfy-core",
-       "ver": "0.45.0",
-       "ue_properties": {
-        "widget_ue_connectable": {},
-        "input_ue_unconnectable": {}
-       },
        "Node name for S&R": "VAEDecode"
       }
      },
@@ -10875,12 +10285,6 @@
       ],
       "title": "rendered side only",
       "properties": {
-       "cnr_id": "comfy-core",
-       "ver": "0.45.0",
-       "ue_properties": {
-        "widget_ue_connectable": {},
-        "input_ue_unconnectable": {}
-       },
        "Node name for S&R": "ImageCrop"
       },
       "widgets_values": [
@@ -11011,12 +10415,6 @@
       ],
       "title": "cut the 22 frames shared with the piece before",
       "properties": {
-       "cnr_id": "geiru-context-suite",
-       "ver": "63e5f610c69ba2cc4999a7e0d692196b3430c02d",
-       "ue_properties": {
-        "widget_ue_connectable": {},
-        "input_ue_unconnectable": {}
-       },
        "Node name for S&R": "GeiruH3ContextTrimExperimental"
       },
       "widgets_values": [
@@ -11126,12 +10524,6 @@
       ],
       "title": "with the source sound",
       "properties": {
-       "cnr_id": "comfy-core",
-       "ver": "0.45.0",
-       "ue_properties": {
-        "widget_ue_connectable": {},
-        "input_ue_unconnectable": {}
-       },
        "Node name for S&R": "CreateVideo"
       },
       "widgets_values": [
@@ -11217,15 +10609,7 @@
        }
       ],
       "title": "piece video",
-      "properties": {
-       "cnr_id": "comfy-core",
-       "ver": "0.45.0",
-       "ue_properties": {
-        "widget_ue_connectable": {},
-        "input_ue_unconnectable": {}
-       },
-       "Node name for S&R": "SaveVideo"
-      },
+      "properties": {},
       "widgets_values": [
        "video/gta_side_by_side/piece2",
        "auto",
@@ -11342,7 +10726,7 @@
     "extra": {}
    },
    {
-    "id": "93266c7c-643f-4568-806f-57b3d620bcc7",
+    "id": "7138565b-88c6-4682-8e22-1f60d42bb01b",
     "version": 1,
     "state": {
      "lastGroupId": 20,
@@ -11373,7 +10757,7 @@
     },
     "inputs": [
      {
-      "id": "9ee8dd3e-7694-45bd-9ba3-950e55db1324",
+      "id": "ae1f6db5-46c9-460c-bf55-8e6e3e898506",
       "name": "image",
       "type": "IMAGE",
       "linkIds": [
@@ -11386,7 +10770,7 @@
       ]
      },
      {
-      "id": "a2703844-b610-4230-b56c-eabc5bb0cdee",
+      "id": "6b9aa71c-d9a5-4f1f-b0de-12f79982e9a3",
       "name": "batch_size",
       "type": "INT",
       "linkIds": [
@@ -11400,7 +10784,7 @@
       ]
      },
      {
-      "id": "829d3a9f-a38a-4b7e-b073-e1fc4d240bd7",
+      "id": "d30aaa9e-b2ef-4976-8d59-cc7be88e0d55",
       "name": "vae",
       "type": "VAE",
       "linkIds": [
@@ -11415,7 +10799,7 @@
     ],
     "outputs": [
      {
-      "id": "2ac66236-d491-482d-b242-b94b0e2715fb",
+      "id": "1abad64e-da86-4948-ac23-123e0fb09d0e",
       "name": "LATENT",
       "type": "LATENT",
       "linkIds": [
@@ -11500,12 +10884,6 @@
       ],
       "title": "source into a 788x444 box",
       "properties": {
-       "cnr_id": "comfy-core",
-       "ver": "0.45.0",
-       "ue_properties": {
-        "widget_ue_connectable": {},
-        "input_ue_unconnectable": {}
-       },
        "Node name for S&R": "ImageScale"
       },
       "widgets_values": [
@@ -11585,12 +10963,6 @@
       ],
       "title": "black canvas",
       "properties": {
-       "cnr_id": "comfy-core",
-       "ver": "0.45.0",
-       "ue_properties": {
-        "widget_ue_connectable": {},
-        "input_ue_unconnectable": {}
-       },
        "Node name for S&R": "EmptyImage"
       },
       "widgets_values": [
@@ -11680,12 +11052,6 @@
       ],
       "title": "source into the top strip",
       "properties": {
-       "cnr_id": "comfy-core",
-       "ver": "0.45.0",
-       "ue_properties": {
-        "widget_ue_connectable": {},
-        "input_ue_unconnectable": {}
-       },
        "Node name for S&R": "ImageCompositeMasked"
       },
       "widgets_values": [
@@ -11763,12 +11129,6 @@
       ],
       "title": "white line",
       "properties": {
-       "cnr_id": "comfy-core",
-       "ver": "0.45.0",
-       "ue_properties": {
-        "widget_ue_connectable": {},
-        "input_ue_unconnectable": {}
-       },
        "Node name for S&R": "EmptyImage"
       },
       "widgets_values": [
@@ -11858,12 +11218,6 @@
       ],
       "title": "line under it",
       "properties": {
-       "cnr_id": "comfy-core",
-       "ver": "0.45.0",
-       "ue_properties": {
-        "widget_ue_connectable": {},
-        "input_ue_unconnectable": {}
-       },
        "Node name for S&R": "ImageCompositeMasked"
       },
       "widgets_values": [
@@ -11916,12 +11270,6 @@
        }
       ],
       "properties": {
-       "cnr_id": "comfy-core",
-       "ver": "0.45.0",
-       "ue_properties": {
-        "widget_ue_connectable": {},
-        "input_ue_unconnectable": {}
-       },
        "Node name for S&R": "VAEEncode"
       }
      },
@@ -11980,12 +11328,6 @@
       ],
       "title": "redraw everything",
       "properties": {
-       "cnr_id": "comfy-core",
-       "ver": "0.45.0",
-       "ue_properties": {
-        "widget_ue_connectable": {},
-        "input_ue_unconnectable": {}
-       },
        "Node name for S&R": "SolidMask"
       },
       "widgets_values": [
@@ -12054,12 +11396,6 @@
       ],
       "title": "...except the top strip",
       "properties": {
-       "cnr_id": "comfy-core",
-       "ver": "0.45.0",
-       "ue_properties": {
-        "widget_ue_connectable": {},
-        "input_ue_unconnectable": {}
-       },
        "Node name for S&R": "SolidMask"
       },
       "widgets_values": [
@@ -12140,12 +11476,6 @@
       ],
       "title": "side by side mask",
       "properties": {
-       "cnr_id": "comfy-core",
-       "ver": "0.45.0",
-       "ue_properties": {
-        "widget_ue_connectable": {},
-        "input_ue_unconnectable": {}
-       },
        "Node name for S&R": "MaskComposite"
       },
       "widgets_values": [
@@ -12199,12 +11529,6 @@
       ],
       "title": "pin the top strip",
       "properties": {
-       "cnr_id": "comfy-core",
-       "ver": "0.45.0",
-       "ue_properties": {
-        "widget_ue_connectable": {},
-        "input_ue_unconnectable": {}
-       },
        "Node name for S&R": "SetLatentNoiseMask"
       }
      }
@@ -12327,7 +11651,7 @@
     "extra": {}
    },
    {
-    "id": "49b8e738-03f6-47e6-9292-e6a8f0c1983c",
+    "id": "a64147d2-0086-45d8-a26d-3fe88beb2530",
     "version": 1,
     "state": {
      "lastGroupId": 20,
@@ -12358,7 +11682,7 @@
     },
     "inputs": [
      {
-      "id": "37456a33-b3c5-48d7-9c6d-6bc450064da9",
+      "id": "606ff849-c5b1-45ee-a318-e903ae47f443",
       "name": "latent",
       "type": "LATENT",
       "linkIds": [
@@ -12371,7 +11695,7 @@
       ]
      },
      {
-      "id": "c744a4f0-4e45-44f5-bfd7-0538db1d4982",
+      "id": "4d1aadac-777b-40b2-ade7-f2ecd2eae416",
       "name": "shot_number",
       "type": "INT",
       "linkIds": [
@@ -12386,7 +11710,7 @@
       ]
      },
      {
-      "id": "07dca1d3-dd6a-4bfb-a048-d120c0715076",
+      "id": "9144904f-4098-4640-8b87-e9e6aa49e8e7",
       "name": "previous_shot",
       "type": "LATENT",
       "linkIds": [
@@ -12400,7 +11724,7 @@
       ]
      },
      {
-      "id": "705ceb5a-6cc6-43f8-bcb5-805b33449013",
+      "id": "8a53c9cd-96f2-4af2-83c8-b3cf2743beef",
       "name": "model",
       "type": "MODEL",
       "linkIds": [
@@ -12414,7 +11738,7 @@
       ]
      },
      {
-      "id": "9832327b-6a43-4a4e-bd3b-d337e33c30cd",
+      "id": "0bba0a85-f55b-4b10-ba6c-b4f65c4ab02d",
       "name": "keyframe",
       "type": "LATENT",
       "linkIds": [
@@ -12431,7 +11755,7 @@
     ],
     "outputs": [
      {
-      "id": "d5d24741-8090-4c4e-a5e8-eaf05dfaf5e7",
+      "id": "ab57be60-8342-4efb-9fd3-d1932fc35068",
       "name": "av_latent",
       "type": "LATENT",
       "linkIds": [
@@ -12444,7 +11768,7 @@
       ]
      },
      {
-      "id": "a0bab309-dd78-47b5-8d8f-5f8443e54e11",
+      "id": "1bd63d5d-cfd5-4ac7-a238-b1230c06b86c",
       "name": "MODEL",
       "type": "MODEL",
       "linkIds": [
@@ -12579,12 +11903,6 @@
       ],
       "title": "Geiru Context: hold its last 22 frames",
       "properties": {
-       "cnr_id": "geiru-context-suite",
-       "ver": "63e5f610c69ba2cc4999a7e0d692196b3430c02d",
-       "ue_properties": {
-        "widget_ue_connectable": {},
-        "input_ue_unconnectable": {}
-       },
        "Node name for S&R": "H3ClownContextExperimental"
       },
       "widgets_values": [
@@ -12694,12 +12012,6 @@
        }
       ],
       "properties": {
-       "cnr_id": "geiru-context-suite",
-       "ver": "63e5f610c69ba2cc4999a7e0d692196b3430c02d",
-       "ue_properties": {
-        "widget_ue_connectable": {},
-        "input_ue_unconnectable": {}
-       },
        "Node name for S&R": "H3ClownContextNoise"
       },
       "widgets_values": [
@@ -12819,12 +12131,6 @@
       ],
       "title": "Geiru Keystone: piece 1's first frame",
       "properties": {
-       "cnr_id": "geiru-context-suite",
-       "ver": "63e5f610c69ba2cc4999a7e0d692196b3430c02d",
-       "ue_properties": {
-        "widget_ue_connectable": {},
-        "input_ue_unconnectable": {}
-       },
        "Node name for S&R": "H3ClownKeyframe"
       },
       "widgets_values": [
@@ -12926,12 +12232,6 @@
        }
       ],
       "properties": {
-       "cnr_id": "geiru-context-suite",
-       "ver": "63e5f610c69ba2cc4999a7e0d692196b3430c02d",
-       "ue_properties": {
-        "widget_ue_connectable": {},
-        "input_ue_unconnectable": {}
-       },
        "Node name for S&R": "GeiruKeystoneAttention"
       },
       "widgets_values": [
@@ -13062,7 +12362,7 @@
     "extra": {}
    },
    {
-    "id": "0164d547-44ee-4828-855e-170e81f5fb80",
+    "id": "7ebdfb98-a816-45dd-b80b-ccd6408f8812",
     "version": 1,
     "state": {
      "lastGroupId": 20,
@@ -13093,7 +12393,7 @@
     },
     "inputs": [
      {
-      "id": "61d62cd0-bf8e-4e7d-ac02-fb219a010811",
+      "id": "8de5b737-65fd-4e49-a796-ec514e7ec7a1",
       "name": "model",
       "type": "MODEL",
       "linkIds": [
@@ -13106,7 +12406,7 @@
       ]
      },
      {
-      "id": "7bc26a78-954f-4ffc-81e0-39797c9fbbe5",
+      "id": "7c972efd-68ed-4460-9471-92be507f7ee7",
       "name": "conditioning",
       "type": "CONDITIONING",
       "linkIds": [
@@ -13119,7 +12419,7 @@
       ]
      },
      {
-      "id": "024c6341-5452-417a-aa9a-38369633d0c7",
+      "id": "3fc13ebd-22f2-4f35-86a7-d4f0f4ba07eb",
       "name": "noise",
       "type": "NOISE",
       "linkIds": [
@@ -13132,7 +12432,7 @@
       ]
      },
      {
-      "id": "ca42788d-796d-4534-89b5-cdb04f04c0a5",
+      "id": "d1f93864-dac8-4678-babd-afe3e93a20c9",
       "name": "sampler",
       "type": "SAMPLER",
       "linkIds": [
@@ -13145,7 +12445,7 @@
       ]
      },
      {
-      "id": "3edc957a-abbd-44b7-aa33-f3175c644f6a",
+      "id": "c6c9be82-4008-4747-9d67-c1399bdddb65",
       "name": "sigmas",
       "type": "SIGMAS",
       "linkIds": [
@@ -13158,7 +12458,7 @@
       ]
      },
      {
-      "id": "a039604f-dead-46cf-a05d-db0a72edc367",
+      "id": "4802a506-294f-4291-9f18-aba9afd59de2",
       "name": "latent_image",
       "type": "LATENT",
       "linkIds": [
@@ -13173,7 +12473,7 @@
     ],
     "outputs": [
      {
-      "id": "d9faf579-68a2-4277-b048-47e04580731c",
+      "id": "ffb7b834-9c6d-46f6-93e3-000823a62c5a",
       "name": "output",
       "type": "LATENT",
       "linkIds": [
@@ -13227,12 +12527,6 @@
        }
       ],
       "properties": {
-       "cnr_id": "comfy-core",
-       "ver": "0.45.0",
-       "ue_properties": {
-        "widget_ue_connectable": {},
-        "input_ue_unconnectable": {}
-       },
        "Node name for S&R": "BasicGuider"
       }
      },
@@ -13299,12 +12593,6 @@
        }
       ],
       "properties": {
-       "cnr_id": "comfy-core",
-       "ver": "0.45.0",
-       "ue_properties": {
-        "widget_ue_connectable": {},
-        "input_ue_unconnectable": {}
-       },
        "Node name for S&R": "SamplerCustomAdvanced"
       }
      }
@@ -13379,7 +12667,7 @@
     "extra": {}
    },
    {
-    "id": "2ffab9f7-93a0-4ecf-aff9-72ab1374e4f0",
+    "id": "595ff501-7a67-4360-8f17-f87670f5db36",
     "version": 1,
     "state": {
      "lastGroupId": 20,
@@ -13410,7 +12698,7 @@
     },
     "inputs": [
      {
-      "id": "259841e1-f85a-4c7f-bfce-721851cae647",
+      "id": "751e7b9e-2e1c-40b7-8869-bdb5b5e00cf6",
       "name": "av_latent",
       "type": "LATENT",
       "linkIds": [
@@ -13423,7 +12711,7 @@
       ]
      },
      {
-      "id": "b6132fec-bbbb-4746-8161-d2ef0d41f986",
+      "id": "b03207b4-9dec-43a7-8267-9da298848044",
       "name": "vae",
       "type": "VAE",
       "linkIds": [
@@ -13436,7 +12724,7 @@
       ]
      },
      {
-      "id": "c67aa0ae-795d-446c-b788-b5bcf33be337",
+      "id": "2f004afa-96e0-4b0d-8026-57215a7f04f7",
       "name": "audio",
       "type": "AUDIO",
       "linkIds": [
@@ -13450,7 +12738,7 @@
       ]
      },
      {
-      "id": "2c62655b-6589-4332-8b47-3a6f77ce6cab",
+      "id": "ec140e7d-f581-4cef-9584-8340741bf70d",
       "name": "shot_number",
       "type": "INT",
       "linkIds": [
@@ -13466,7 +12754,7 @@
     ],
     "outputs": [
      {
-      "id": "07093c8d-9442-4d97-b68a-3b945bed2ca6",
+      "id": "af09cae5-b099-41d4-9646-6ce166c59f43",
       "name": "images",
       "type": "IMAGE",
       "linkIds": [
@@ -13479,7 +12767,7 @@
       ]
      },
      {
-      "id": "4094d318-db03-453a-a20c-a16b7d5134ff",
+      "id": "547bb236-da62-423b-8044-9cfcd6858c71",
       "name": "audio",
       "type": "AUDIO",
       "linkIds": [
@@ -13533,12 +12821,6 @@
        }
       ],
       "properties": {
-       "cnr_id": "comfy-core",
-       "ver": "0.45.0",
-       "ue_properties": {
-        "widget_ue_connectable": {},
-        "input_ue_unconnectable": {}
-       },
        "Node name for S&R": "LTXVSeparateAVLatent"
       }
      },
@@ -13581,12 +12863,6 @@
        }
       ],
       "properties": {
-       "cnr_id": "comfy-core",
-       "ver": "0.45.0",
-       "ue_properties": {
-        "widget_ue_connectable": {},
-        "input_ue_unconnectable": {}
-       },
        "Node name for S&R": "VAEDecode"
       }
      },
@@ -13660,12 +12936,6 @@
       ],
       "title": "rendered side only",
       "properties": {
-       "cnr_id": "comfy-core",
-       "ver": "0.45.0",
-       "ue_properties": {
-        "widget_ue_connectable": {},
-        "input_ue_unconnectable": {}
-       },
        "Node name for S&R": "ImageCrop"
       },
       "widgets_values": [
@@ -13796,12 +13066,6 @@
       ],
       "title": "cut the 22 frames shared with the piece before",
       "properties": {
-       "cnr_id": "geiru-context-suite",
-       "ver": "63e5f610c69ba2cc4999a7e0d692196b3430c02d",
-       "ue_properties": {
-        "widget_ue_connectable": {},
-        "input_ue_unconnectable": {}
-       },
        "Node name for S&R": "GeiruH3ContextTrimExperimental"
       },
       "widgets_values": [
@@ -13911,12 +13175,6 @@
       ],
       "title": "with the source sound",
       "properties": {
-       "cnr_id": "comfy-core",
-       "ver": "0.45.0",
-       "ue_properties": {
-        "widget_ue_connectable": {},
-        "input_ue_unconnectable": {}
-       },
        "Node name for S&R": "CreateVideo"
       },
       "widgets_values": [
@@ -14002,15 +13260,7 @@
        }
       ],
       "title": "piece video",
-      "properties": {
-       "cnr_id": "comfy-core",
-       "ver": "0.45.0",
-       "ue_properties": {
-        "widget_ue_connectable": {},
-        "input_ue_unconnectable": {}
-       },
-       "Node name for S&R": "SaveVideo"
-      },
+      "properties": {},
       "widgets_values": [
        "video/gta_side_by_side/piece3",
        "auto",
@@ -14127,7 +13377,7 @@
     "extra": {}
    },
    {
-    "id": "ec121498-8fd1-402c-97c4-07c45e627694",
+    "id": "ea3d5840-f17c-4cfc-9ff4-e0f7a588b2dd",
     "version": 1,
     "state": {
      "lastGroupId": 20,
@@ -14158,7 +13408,7 @@
     },
     "inputs": [
      {
-      "id": "568e4ddc-015b-4f7c-921e-0fe09800d207",
+      "id": "bc63d1f9-264f-450f-b44c-8196e511409e",
       "name": "image1",
       "type": "IMAGE",
       "linkIds": [
@@ -14171,7 +13421,7 @@
       ]
      },
      {
-      "id": "0b2375d2-8a38-4fb5-9b79-16aa5b78f293",
+      "id": "5b1cf955-3c62-478b-b862-1910caa00371",
       "name": "image2",
       "type": "IMAGE",
       "linkIds": [
@@ -14184,7 +13434,7 @@
       ]
      },
      {
-      "id": "4a7f8807-2465-4399-bb46-c0d962e2f10d",
+      "id": "3f90a6ef-7232-4aad-8108-48a1dec26d30",
       "name": "image2_1",
       "type": "IMAGE",
       "linkIds": [
@@ -14197,7 +13447,7 @@
       ]
      },
      {
-      "id": "0e666b02-1803-4145-bdc8-9d18920845d0",
+      "id": "91da8cb5-100c-4c2d-910c-a674ab52190d",
       "name": "audio1",
       "type": "AUDIO",
       "linkIds": [
@@ -14210,7 +13460,7 @@
       ]
      },
      {
-      "id": "7e8d878a-2ed7-4413-afb0-b888cd5c6cd7",
+      "id": "aabf38cc-7f3d-4a3c-b774-d05bb557a2ed",
       "name": "audio2",
       "type": "AUDIO",
       "linkIds": [
@@ -14223,7 +13473,7 @@
       ]
      },
      {
-      "id": "fabb0cc4-4a51-4661-9ad3-22347cf1db22",
+      "id": "94376508-c774-4d95-b2c6-6443ce597d5c",
       "name": "audio2_1",
       "type": "AUDIO",
       "linkIds": [
@@ -14278,12 +13528,6 @@
        }
       ],
       "properties": {
-       "cnr_id": "comfy-core",
-       "ver": "0.45.0",
-       "ue_properties": {
-        "widget_ue_connectable": {},
-        "input_ue_unconnectable": {}
-       },
        "Node name for S&R": "ImageBatch"
       }
      },
@@ -14326,12 +13570,6 @@
        }
       ],
       "properties": {
-       "cnr_id": "comfy-core",
-       "ver": "0.45.0",
-       "ue_properties": {
-        "widget_ue_connectable": {},
-        "input_ue_unconnectable": {}
-       },
        "Node name for S&R": "ImageBatch"
       }
      },
@@ -14383,12 +13621,6 @@
        }
       ],
       "properties": {
-       "cnr_id": "comfy-core",
-       "ver": "0.45.0",
-       "ue_properties": {
-        "widget_ue_connectable": {},
-        "input_ue_unconnectable": {}
-       },
        "Node name for S&R": "AudioConcat"
       },
       "widgets_values": [
@@ -14446,12 +13678,6 @@
        }
       ],
       "properties": {
-       "cnr_id": "comfy-core",
-       "ver": "0.45.0",
-       "ue_properties": {
-        "widget_ue_connectable": {},
-        "input_ue_unconnectable": {}
-       },
        "Node name for S&R": "AudioConcat"
       },
       "widgets_values": [
@@ -14550,12 +13776,6 @@
        }
       ],
       "properties": {
-       "cnr_id": "comfy-core",
-       "ver": "0.45.0",
-       "ue_properties": {
-        "widget_ue_connectable": {},
-        "input_ue_unconnectable": {}
-       },
        "Node name for S&R": "CreateVideo"
       },
       "widgets_values": [
@@ -14641,15 +13861,7 @@
        }
       ],
       "title": "the whole thing",
-      "properties": {
-       "cnr_id": "comfy-core",
-       "ver": "0.45.0",
-       "ue_properties": {
-        "widget_ue_connectable": {},
-        "input_ue_unconnectable": {}
-       },
-       "Node name for S&R": "SaveVideo"
-      },
+      "properties": {},
       "widgets_values": [
        "video/gta_side_by_side/joined",
        "auto",
@@ -14761,7 +13973,6 @@
  },
  "config": {},
  "extra": {
-  "ue_links": [],
   "ds": {
    "scale": 0.9,
    "offset": [

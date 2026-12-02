@@ -58,7 +58,7 @@ Both are folded into labelled subgraphs, with notes on every section. The settin
 - `qwen3vl_32b_minimax_h3_int8_convrot` (text encoder)
 - `minimax_h3_video_vae_int8_convrot` and `minimax_h3_audio_vae_fp32`
 
-**Example inputs:** copy `example_inputs/gta_example/` into `ComfyUI/input/`, so you have `ComfyUI/input/gta_example/...`.
+**Example inputs:** copy the files in `example_inputs/` straight into `ComfyUI/input/` (not a subfolder: stock ComfyUI's loaders only list files at the top of `input/`).
 
 ## Using the ENDLESS workflow
 
