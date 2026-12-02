@@ -2,13 +2,25 @@
 
 Character swaps with MiniMax H3: no character LoRAs, no Viggle, no masking the character. Just prompting and latent pinning, chained so it can run as long as you want.
 
+![what is kept and what is rendered](docs/how_it_works.gif)
+
+*Top: the original video, pinned. Bottom: what H3 renders while copying it. Only the bottom is kept.*
+
 ## How it works
 
-- The original video goes in the **top strip** of a 1472x1280 canvas. A noise mask **pins** it, so it's never redrawn.
-- H3 draws the swapped character in the **bottom 1472x832**, copying the motion, timing and camera from the top. The bottom is cropped out at the end.
-- The original side doesn't need to be the same size as the rendered side. Here it's a 788x444 box, so most of the resolution goes to the new video.
-- The prompt describes the **whole frame**: the top strip (the original) and the bottom (the swapped character doing the same thing), with timestamps. Getting the prompt right is most of the work.
-- **Chaining:** each piece starts with the **last 22 frames of the piece before**, held from its real **latent** (Geiru Context), not from decoded video, so there are no colour seams at the joins. Geiru Keystone + Keystone Attention keep the first piece's look, so a long chain doesn't get darker.
+**The canvas and the mask.** The original video goes in the **top strip** of a 1472x1280 canvas. The noise mask is **black (0) on the top strip**, so it's kept exactly as is, and **white (1) on the bottom**, so H3 draws it. The original side doesn't have to be the same size as the rendered side: here it's a 788x444 box, so most of the resolution goes to the new video. At the end, only the bottom is cropped out.
+
+![canvas, mask, final](docs/how_canvas.png)
+
+**The noise.** Sampling starts with the bottom as pure noise, and over the 6 steps it turns into the picture. The top strip stays the original footage at every step, and H3 copies its motion, timing and camera into the bottom.
+
+![the 6 steps](docs/how_noise.png)
+
+**The prompt** describes the **whole frame**: the top strip (the original) and the bottom (the swapped character doing the same thing), with timestamps. Getting the prompt right is most of the work.
+
+**Chaining.** Each piece starts with the **last 22 frames of the piece before**, copied from its real **latent** (Geiru Context), not from decoded video, so there are no colour seams at the joins. Geiru Keystone + Keystone Attention pull every piece toward piece 1's first frame, so a long chain doesn't get darker.
+
+![how the pieces chain](docs/how_chain.png)
 
 ## What's happening, step by step
 
