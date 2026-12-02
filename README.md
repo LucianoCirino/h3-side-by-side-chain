@@ -10,6 +10,30 @@ Character swaps with MiniMax H3: no character LoRAs, no Viggle, no masking the c
 - The prompt describes the **whole frame**: the top strip (the original) and the bottom (the swapped character doing the same thing), with timestamps. Getting the prompt right is most of the work.
 - **Chaining:** each piece starts with the **last 22 frames of the piece before**, held from its real **latent** (Geiru Context), not from decoded video, so there are no colour seams at the joins. Geiru Keystone + Keystone Attention keep the first piece's look, so a long chain doesn't get darker.
 
+## What's happening, step by step
+
+The example is the first 22 s of my **Geiru Theft Auto** video, made with the ENDLESS workflow in 3 runs (192 frames each).
+
+**1. The source**: the original game footage.
+[`docs/1_source.mp4`](docs/1_source.mp4)
+
+![source](docs/step1_source.jpg)
+
+**2. Each render, before the cut**: the full 1472x1280 canvas H3 renders. The **top strip is the original**, pinned and untouched. The **bottom is H3's**, copying the motion and timing from the top. One run per piece.
+[`piece 1`](docs/2_piece1_full_canvas.mp4) · [`piece 2`](docs/2_piece2_full_canvas.mp4) · [`piece 3`](docs/2_piece3_full_canvas.mp4)
+
+![pieces, full canvas](docs/step2_pieces_full_canvas.jpg)
+
+**3. The pieces chained, before the cut**: each piece starts with the last 22 frames of the one before (held from its latent), so those 22 frames are cut once and the pieces butt together. The frames below are just before and after each join.
+[`docs/3_chained_full_canvas.mp4`](docs/3_chained_full_canvas.mp4)
+
+![chained, around the joins](docs/step3_chained_joins.jpg)
+
+**4. The final video**: the bottom cropped out, with the source's sound.
+[`docs/4_final_cropped.mp4`](docs/4_final_cropped.mp4)
+
+![final](docs/step4_final.jpg)
+
 ## The two workflows
 
 | file | what it is |
