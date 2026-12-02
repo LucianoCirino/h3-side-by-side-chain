@@ -73,7 +73,7 @@ Both are folded into labelled subgraphs, with notes on every section. The settin
 ## Settings that matter
 
 - **lcm, 6 steps**, manual sigmas `1.0, 0.973, 0.923, 0.8, 0.571, 0.333, 0`, no CFG.
-- **16 GB:** KJ Chunk FeedForward + Low VRAM Attention with **head_chunks 14**. Geiru Keystone Attention follows that number; at the default 4, its blend ran out of memory on a 209-frame piece.
+- **16 GB:** KJ Chunk FeedForward + Low VRAM Attention with **head_chunks 14**. Geiru Keystone Attention follows that number; at the default 4, its blend ran out of memory on a 209-frame piece. Tested on Linux with the 16 GB card driving no monitors (they're on a second GPU), so it had nearly all 16 GB. If your card also runs your desktop, keep 14, and if you still run out, make the pieces shorter (e.g. 141 frames).
 - **Speed:** KJ Mem Eff Sage on the dense steps + ComfyUI's Block Sparse Attention on the middle steps. About **3x** plain attention on a 5070 Ti (needs a recent sageattention, RTX 40/50).
 
 ## Measured on one RTX 5070 Ti (16 GB)
